@@ -39,7 +39,6 @@ def getattr_nested(some_dict, key, key2=None):
     >>> getattr_nested({'a': {'b': 1}}, 'a', 'b')
     1
     >>> getattr_nested({'a': {'b': 1}}, 'a', 'c')
-    None
     >>> getattr_nested({'a': {'b': {'c': 2}}}, 'a/b/c')
     2
     """

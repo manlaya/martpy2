@@ -161,12 +161,12 @@ class MartFract:
 
     Examples
     --------
-    >>> mf = MartFract.from_file('model.fract')
-    >>> mf.fractures[0]['type']
+    >>> mf = MartFract.from_file('model.fract')  # doctest: +SKIP
+    >>> mf.fractures[0]['type']  # doctest: +SKIP
     'semi_perm'
-    >>> mf.fractures[0]['params']['permeability']
+    >>> mf.fractures[0]['params']['permeability']  # doctest: +SKIP
     0.009278
-    >>> mf.write_file('out.fract')
+    >>> mf.write_file('out.fract')  # doctest: +SKIP
     """
 
     def __init__(self, title='Marthe fractures', fractures=None):

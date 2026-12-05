@@ -84,7 +84,7 @@ filterwarnings = [
 # verbose): `tox -e pandas2 -- -v`
 [tool.tox]
 requires = ["tox>=4"]
-env_list = ["pandas2", "pandas3"]
+env_list = ["pandas2", "pandas3", "doctest"]
 
 [tool.tox.env_run_base]
 description = "run unit tests"
@@ -107,6 +107,15 @@ commands = [
 # as tox order is: deps (pandas3), package_deps (gm, so pandas2), package --no-deps
 # this allow to add pandas 3 install before running pytest but after all prev steps
 commands_pre = [["python3", "-m", "pip", "install" , "pandas>=3"]]
+
+[tool.tox.env.doctest]
+description = "run examples in docstrings"
+deps = [
+    "pytest",
+]
+commands = [
+    ["pytest", "-o", "addopts=", "--doctest-modules", "src/martpy"],
+]
 
 
 [tool.numpydoc_validation]

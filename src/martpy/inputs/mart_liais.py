@@ -39,8 +39,8 @@ class MartLiais(pd.DataFrame):
 
     Examples
     --------
-    >>> liais = MartLiais.from_file('model.liais')
-    >>> liais.write_file('out.liais')
+    >>> liais = MartLiais.from_file('model.liais')  # doctest: +SKIP
+    >>> liais.write_file('out.liais')  # doctest: +SKIP
     """
 
     def __init__(self, df):

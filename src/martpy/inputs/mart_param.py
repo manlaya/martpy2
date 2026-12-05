@@ -19,7 +19,9 @@ class MartParams:
     >>> mart_params = MartParams.from_template()
     >>> mart_params.write_file('params.mart')
     >>> params = MartParams.from_file('params.mart')
-    >>> params['general_params']
+    >>> params['stdout']  # doctest: +ELLIPSIS
+    {'max_control_screen': 0, 'control_flow_balance': 0, ...}
+
     """
 
     def __init__(self,
@@ -175,7 +177,7 @@ def read_general_parameters(mart_file):
 
     Example
     -------
-    >>> mpar = read_general_parameters('toto.mart')
+    >>> mpar = read_general_parameters('toto.mart')  # doctest: +SKIP
     """
     parsed_params = _parse_mart_file(mart_file)
     return MartParams(**parsed_params)

@@ -28,6 +28,36 @@ def extract_layer_transfers(
         parameter is provided, `None` is returned and a netCDF file
         containing the layer transfers is written instead.
 
+    Examples
+    --------
+    >>> ds = extract_layer_transfers('tests/data/mart_outputs/others/bilandeb.txt')
+    >>> ds
+    <xarray.Dataset> Size: 3kB
+    Dimensions:      (time: 3, layer: 10, destination: 10)
+    Coordinates:
+      * time         (time) int64 24B 0 1 2
+      * layer        (layer) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
+      * destination  (destination) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
+    Data variables:
+        transfer     (time, layer, destination) float64 2kB nan -4.37e-05 ... nan
+        recharge     (time, layer) float64 240B 0.0 0.0 0.0 ... 0.0136 0.00053 0.0
+
+    >>> extract_layer_transfers(
+    ...     marthe_file='tests/data/mart_outputs/others/bilandeb.txt',
+    ...     netcdf_file='tests/tmp_outputs/mart_74_transfers.nc'
+    ... )
+    >>> import xarray as xr
+    >>> xr.load_dataset('tests/tmp_outputs/mart_74_transfers.nc')
+    <xarray.Dataset> Size: 3kB
+    Dimensions:      (time: 3, layer: 10, destination: 10)
+    Coordinates:
+      * time         (time) int64 24B 0 1 2
+      * layer        (layer) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
+      * destination  (destination) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
+    Data variables:
+        transfer     (time, layer, destination) float64 2kB nan -4.37e-05 ... nan
+        recharge     (time, layer) float64 240B 0.0 0.0 0.0 ... 0.0136 0.00053 0.0
+
     """
     with open(marthe_file, 'r', encoding='cp1252') as f:
         txt = f.read()

@@ -282,7 +282,7 @@ class MartHisto(pd.DataFrame):
 
         Example
         -------
-        >>> res = MartHisto.from_pd(pd.concat([df, previous_histo_df]))
+        >>> res = MartHisto.from_pd(pd.concat([df, previous_histo_df]))  # doctest: +SKIP
         """
         if df is None or df.empty:
             df = pd.DataFrame(columns=[

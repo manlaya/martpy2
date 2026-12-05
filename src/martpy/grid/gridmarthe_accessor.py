@@ -18,8 +18,8 @@ class MartGrid(object):
 
     Example
     --------
-    >>> ds = gm.load_marthe_grid(**kwargs)
-    >>> ds.mart.dropna('permeab', 0.)
+    >>> ds = gm.load_marthe_grid(**kwargs)  # doctest: +SKIP
+    >>> ds.mart.dropna('permeab', 0.)  # doctest: +SKIP
     """
     def __init__(self, xr_obj: Union[xr.Dataset, None] = None):
         self.obj = xr_obj

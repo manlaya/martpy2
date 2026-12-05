@@ -294,7 +294,7 @@ class MartTimeSteps:
 
         Examples
         --------
-        >>> pastp = read_mart_timesteps('hallue.pastp')
+        >>> pastp = read_mart_timesteps('tests/data/mart_76/hallue.pastp')
         >>> act = pastp.get_actions()  # get all actions
         >>> act = pastp.get_actions(time='2012-07-31')  # get actions for specific time
         >>> act = pastp.get_actions(step=[0,-1])  # get actions for specific step
@@ -570,7 +570,7 @@ class MartTimeSteps:
 
         Example
         -------
-        >>> pastp.set_forcings(
+        >>> pastp.set_forcings(  # doctest: +SKIP
         ...     [
         ...         'DRAIN_SURFEX_V8F_JOU_{}_{}_ASCII',
         ...         'RUNOFF_SURFEX_V8F_JOU_{}_{}_ASCII'

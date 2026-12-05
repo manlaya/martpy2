@@ -1,0 +1,1660 @@
+Craie NPC
+
+ Logiciel : Marthe, Version : 7.9.0  (2026-02-17)
+     J /M/ Ann
+ le 20/08/2026 à 17h22
+
+ Fichier Projet : craie_npc_safran.rma
+
+ Méthode de Résolution de l'Hydrodynamique :
+ Résolution Hydrodynamique : Gradients Conjugués Eisenstat
+   Précision = 15 chiffres
+
+   Résolution avec schéma Pseudo Non-Saturé (5.0 %)
+
+
+ -------------------------------------------------------------------------------
+ Pas de temps de modèle n° 0 ** pour initialisation **
+ -------------------------------------------------------------------------------
+ Date calendaire : 31/07/1990
+ -------------------------------------------------------------------------------
+ ** Couc:  4 Col:170 Lig:124 Charge imposée à     19.013 > Débord=    19.000 **
+ ** Couc:  4 Col:159 Lig:125 Charge imposée à     21.010 > Débord=    21.000 **
+ ** Couc:  4 Col:155 Lig:129 Charge imposée à     29.055 > Débord=    29.000 **
+
+ ==> Les Index de Suintement et de Débordement
+     ou Gradient Unitaires de ces 3 maille(s)
+     à Charge hydraulique imposée ont été annulés à partir de ce pas de temps
+     => vérifier si c'est ce que vous souhaitiez
+
+ ** Gigogne : 1                                                              **
+ ** Couc:  4 Col: 95 Lig:202 Charge imposée à     27.081 > Débord=    27.000 **
+ ** Gigogne : 1                                                              **
+ ** Couc:  4 Col: 97 Lig:206 Charge imposée à     27.007 > Débord=    27.000 **
+ ** Gigogne : 1                                                              **
+ ** Couc:  4 Col:104 Lig:221 Charge imposée à     29.379 > Débord=    29.000 **
+ ** Gigogne : 1                                                              **
+ ** Couc:  4 Col:107 Lig:231 Charge imposée à     29.146 > Débord=    29.000 **
+ ** Gigogne : 1                                                              **
+ ** Couc:  4 Col:114 Lig:249 Charge imposée à     28.020 > Débord=    28.000 **
+
+ ==> Les Index de Suintement et de Débordement
+     ou Gradient Unitaires de ces 5 maille(s)
+     à Charge hydraulique imposée ont été annulés à partir de ce pas de temps
+     => vérifier si c'est ce que vous souhaitiez
+
+ Itération : 11 => Coeff. de relaxation = .5000
+========================================================
+ Récapitulation de la Convergence du calcul de la Charge hydraulique
+ Sous  Itér   Var Moy   Var Maxi    Q_Résid   Var Débit    Nb_Itérat
+  Pas                   Itérat 1   Itérat 1   Débord Nap   internes
+    1    1  2.466E+00 -6.944E+03  1.004E+04 (  6.7E+01 >)    50
+    1    2  1.081E+00 -2.083E+03  3.043E+03 ( -4.7E+01 >)    50
+    1    3  5.202E-01 -6.250E+02  9.086E+02 ( -1.4E+01 >)    50
+    1    4  2.065E-01 -1.875E+02  2.750E+02 ( -4.3E+00 >)    50
+    1    5  7.526E-02 -5.785E+01  8.373E+01 ( -1.3E+00 >)    50
+    1    6  1.747E-02 -1.736E+01  2.484E+01 ( -3.2E-01 >)    50
+    1    7  6.469E-03 -5.207E+00  7.445E+00 ( -9.2E-02 >)    50
+    1    8  2.239E-03 -1.561E+00  2.286E+00 ( -2.8E-02 >)    21
+    1    9  2.174E-04 -4.598E-01  6.792E-01 ( -8.2E-03 >)     2
+    1   10  1.637E-04 -1.927E+00  2.113E-01 ( -1.7E-03 >)     2
+    1   11  3.371E-05 -3.705E-01  6.107E-02 ( -9.9E-03 >)     1
+    1   12  2.428E-05 -1.996E-01  3.142E-02 ( -1.4E-03 >)     1
+    1   13  1.893E-05 -1.089E-01  1.708E-02 ( -7.5E-04  )     1
+========================================================
+
+      Écart maxi / Écart moyen = 5750.8
+
+ Une sous-relaxation pourrait éventuellement diminuer ce ratio
+   (ce ratio ne préjuge en rien la qualité de la convergence)
+ en particulier si la précision maximum est atteinte
+
+   Couche : Alluvions et sables littoraux
+ $ Bilan en unité de Débit couche  1 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =  3.971E-03
+ Débits Sortant /Charges Impos. =                -3.448E-04
+ Débits Entrant dans les Mailles=  3.165E-06
+ Débits Sortant des Mailles     =                -1.180E-04
+ Débit d'Échange par le Bas     =                -3.685E-03 ( +  1.058E-03
+                                                                -4.744E-03 )
+ Débit de Débordement/Suintement=                -7.877E-04
+ Débits Rivière -> Nappe        =  9.621E-04          0.000 (  9.621E-04 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          =  6.980E-15                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.211E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global =  1.148E-04
+
+
+ Débit   Résiduel Maximal             =  8.059E-05 Col: 170 , Lig: 126
+ soit un Écart de Charge de           : -2.948E-04
+ Hauteur Résiduelle d'Erreur Maximale = -9.201E-04 Col: 5 , Lig: 156
+                                                   (Gigogne 1)
+
+ 925 maille(s) quasi-dénoyée(s) dans la couche n° 1
+
+ 2 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 1
+
+
+   Couche : Limons
+ - Bilan en unité de Débit couche 2 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =  2.529E-04
+ Débits Sortant /Charges Impos. =                -1.166E-06
+ Débits Entrant dans les Mailles=  1.470E-06
+ Débits Sortant des Mailles     =                -1.064E-06
+ Débit d'Échange par le haut    =  4.372E-05                ( +  5.405E-05
+                                                                -1.033E-05 )
+ Débit d'Échange par le Bas     =                -3.032E-04 ( +  1.812E-04
+                                                                -4.845E-04 )
+ Débits Rivière -> Nappe        =  7.419E-06          0.000 (  7.419E-06 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          =  2.168E-17                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  2.535E-06                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -4.061E-07
+
+
+ Débit   Résiduel Maximal             =  7.743E-07 Col: 188 , Lig: 124
+ soit un Écart de Charge de           : -4.377E-03
+ Hauteur Résiduelle d'Erreur Maximale = -7.535E-03 Col: 84 , Lig: 189
+                                                   (Gigogne 1)
+
+ 8876 maille(s) quasi-dénoyée(s) dans la couche n° 2
+
+
+   Couche : Sables du Thanetien
+ - Bilan en unité de Débit couche 4 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =  1.595E-02
+ Débits Sortant /Charges Impos. =                -1.706E-04
+ Débits Entrant dans les Mailles=  3.172E-04
+ Débits Sortant des Mailles     =                -1.004E-05
+ Débit d'Échange par le Haut    =                -1.231E-04 ( +  9.013E-04
+                                                                -1.024E-03 )
+ Débit d'Échange par le Bas     =                -1.485E-02 ( +  5.761E-05
+                                                                -1.491E-02 )
+ Débit de Débordement/Suintement=                -6.727E-04
+ Débits Rivière -> Nappe        =  2.853E-06     -4.444E-04 ( -4.416E-04 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          =  1.553E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  3.272E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -3.072E-04
+
+
+ Débit   Résiduel Maximal             =  1.082E-04 Col: 170 , Lig: 126
+ soit un Écart de Charge de           :  3.951E-04
+ Hauteur Résiduelle d'Erreur Maximale =  4.599E-02 Col: 154 , Lig: 135
+
+ 1011 maille(s) quasi-dénoyée(s) dans la couche n° 4
+
+ 12 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 4
+
+
+   Couche : Argiles du Thanetien inf.
+ - Bilan en unité de Débit couche 5 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =  1.420E-06
+ Débits Sortant /Charges Impos. =                -6.767E-07
+ Débits Entrant dans les Mailles=  8.379E-07
+ Débits Sortant des Mailles     =                -7.339E-07
+ Débit d'Échange par le haut    =  1.512E-02                ( +  1.516E-02
+                                                                -4.125E-05 )
+ Débit d'Échange par le Bas     =                -1.514E-02 ( +  1.245E-04
+                                                                -1.527E-02 )
+ Débits Rivière -> Nappe        =  1.054E-04     -8.337E-05 (  2.204E-05 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          = -1.561E-17                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.572E-06                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -1.039E-07
+
+
+ Débit   Résiduel Maximal             =  2.003E-07 Col: 154 , Lig: 135
+ soit un Écart de Charge de           : -1.253E-02
+ Hauteur Résiduelle d'Erreur Maximale = -1.422E-02 Col: 84 , Lig: 189
+                                                   (Gigogne 1)
+
+ 2227 maille(s) quasi-dénoyée(s) dans la couche n° 5
+
+
+   Couche : Craie du Turonien sup. - Santonien productive
+ - Bilan en unité de Débit couche 6 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =     0.7659
+ Débits Sortant /Charges Impos. =                   -0.5629
+ Débits Entrant dans les Mailles=  9.510E-04
+ Débits Sortant des Mailles     =                -6.580E-04
+ Débit d'Échange par le haut    =  1.895E-02                ( +  1.928E-02
+                                                                -3.348E-04 )
+ Débit d'Échange par le Bas     =  4.229E-02                ( +  6.704E-02
+                                                                -2.475E-02 )
+ Débit de Débordement/Suintement=                   -0.1342
+ Débits Rivière -> Nappe        =  1.091E-02        -0.1412 (    -0.1303 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          = -6.284E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.609E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -2.930E-04
+
+
+ Débit   Résiduel Maximal             =  2.345E-05 Col: 171 , Lig: 128
+ soit un Écart de Charge de           :  1.503E-05
+ Hauteur Résiduelle d'Erreur Maximale =  5.038E-04 Col: 174 , Lig: 159
+
+ 527 maille(s) quasi-dénoyée(s) dans la couche n° 6
+
+ 6 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 6
+
+
+   Couche : Craie du Turonien sup. - Santonien non productive
+ - Bilan en unité de Débit couche 7 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =  7.705E-05
+ Débits Sortant /Charges Impos. =                -1.023E-04
+ Débits Entrant dans les Mailles=  1.132E-05
+ Débits Sortant des Mailles     =                -8.129E-06
+ Débit d'Échange par le Haut    =                -2.407E-02 ( +  1.045E-04
+                                                                -2.417E-02 )
+ Débit d'Échange par le Bas     =  2.409E-02                ( +  2.415E-02
+                                                                -5.730E-05 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          =  7.321E-16                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.944E-05                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -3.186E-06
+
+
+ Débit   Résiduel Maximal             =  9.290E-07 Col: 179 , Lig: 152
+ soit un Écart de Charge de           : -3.074E-05
+ Hauteur Résiduelle d'Erreur Maximale =  5.402E-05 Col: 181 , Lig: 163
+
+ 1 maille(s) quasi-dénoyée(s) dans la couche n° 7
+
+
+   Couche : Turonien moyen et inf.
+ - Bilan en unité de Débit couche 8 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =     0.1957
+ Débits Sortant /Charges Impos. =                -3.707E-04
+ Débits Entrant dans les Mailles=  3.924E-03
+ Débits Sortant des Mailles     =                -1.383E-04
+ Débit d'Échange par le Haut    =                -4.232E-02 ( +  2.471E-02
+                                                                -6.703E-02 )
+ Débit d'Échange par le Bas     =                   -0.1059 ( +  5.868E-02
+                                                                   -0.1645 )
+ Débit de Débordement/Suintement=                -4.908E-02
+ Débits Rivière -> Nappe        =  3.574E-04     -2.235E-03 ( -1.878E-03 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          =  1.252E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  4.062E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -3.786E-03
+
+
+ Débit   Résiduel Maximal             =  2.917E-03 Col: 172 , Lig: 157
+ soit un Écart de Charge de           :  6.566E-03
+ Hauteur Résiduelle d'Erreur Maximale =  8.409E-02 Col: 171 , Lig: 157
+
+ 48 maille(s) quasi-dénoyée(s) dans la couche n° 8
+
+ 3 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 8
+
+
+   Couche : Cenomanien
+ - Bilan en unité de Débit couche 9 : Pas de temps n° 0 - t= 212.000 ----
+
+ Débits Entrant /Charges Impos. =  5.047E-02
+ Débits Sortant /Charges Impos. =                   -0.1552
+ Débits Entrant dans les Mailles=  1.326E-03
+ Débits Sortant des Mailles     =                -2.447E-03
+ Débit d'Échange par le haut    =     0.1059                ( +     0.1645
+                                                                -5.868E-02 )
+ Débit d'Échange par le Bas     =      0.000                ( +      0.000
+                                                                     0.000 )
+ Débits Rivière -> Nappe        =      0.000     -2.052E-05 ( -2.052E-05 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          =  1.313E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  3.772E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global =  1.121E-03
+
+
+ Débit   Résiduel Maximal             =  2.296E-03 Col: 172 , Lig: 157
+ soit un Écart de Charge de           : -5.310E-03
+ Hauteur Résiduelle d'Erreur Maximale =     0.1387 Col: 171 , Lig: 156
+
+ 26 maille(s) quasi-dénoyée(s) dans la couche n° 9
+
+
+==============================================================================
+                              Bilan Global des débits : Pas de temps n° 0
+==============================================================================
+
+ - Bilan en unité de Débit : Pas de temps n° 0 - t= 212.000 -------------
+
+ Débits Entrant /Charges Impos. =      1.032
+ Débits Sortant /Charges Impos. =                   -0.7191
+ Débits Entrant dans les Mailles=  6.535E-03
+ Débits Sortant des Mailles     =                -3.381E-03
+ Débit de Débordement/Suintement=                   -0.1847
+ Débits Rivière -> Nappe        =  1.234E-02        -0.1440 (    -0.1317 )
+ ------------------------------------------------------------------------------
+     Bilan de Contrôle          = -1.394E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  9.916E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -3.154E-03
+
+
+ Débit   Résiduel Maximal             =  2.917E-03 Col: 172 , Lig: 157 , Cou: 8
+ soit un Écart de Charge de           :  6.566E-03
+ Hauteur Résiduelle d'Erreur Maximale =     0.1387 Col: 171 , Lig: 156 , Cou: 9
+
+ 13641 maille(s) quasi-dénoyée(s)  au total
+
+ 23 maille(s) déborde(nt) ou suinte(nt) au total
+
+ Somme abs (Débits résiduels)   =  9.916E-03 Flux Total maxi = 1.048
+ d'où une convergence interne à :     0.9463 %   d'erreur
+ Écart de bilan global          = -3.154E-03    (bouclage entrées/sorties
+                                                 avec les débits de pompage/injection calculés)
+ d'où une convergence globale à :    -0.3010 %   d'erreur
+
+
+
+         Débits échangés entre les 10 couches
+
+ Num | Contribution des couches ( > 0 si la couche exporte ; < 0 si elle reçoit)
+ Couc|     1 |     2 |     3 |     4 |     5 |     6 |     7 |     8 |Recharg| Total |
+ ====|=======|=======|=======|=======|=======|=======|=======|=======|=======|=======|
+     |       |       |       |       |       |       |       |       |       |       |
+   1 |     * |-4.37-5|      0| 1.93-4|-2.67-4|-3.57-3|      0|      0|      0|-3.69-3|  Alluvions et sables littoraux
+     |       |       |       |       |       |       |       |       |       |       |
+   2 | 4.37-5|     * |      0|-6.96-5|-1.04-4| -1.3-4|      0| 3.89-7|      0| -2.6-4|  Limons
+     |       |       |       |       |       |       |       |       |       |       |
+   3 |      0|      0|     * |      0|      0|      0|      0|      0|      0|      0|  Argiles de l'Ypresien
+     |       |       |       |       |       |       |       |       |       |       |
+   4 |-1.93-4| 6.96-5|      0|     * |-0.0147|-1.01-4|      0|      0|      0| -0.015|  Sables du Thanetien
+     |       |       |       |       |       |       |       |       |       |       |
+   5 | 2.67-4| 1.04-4|      0| 0.0147|     * |-0.0152|      0|  7.2-6|      0|-2.29-5|  Argiles du Thanetien inf.
+     |       |       |       |       |       |       |       |       |       |       |
+   6 | 3.57-3|  1.3-4|      0| 1.01-4| 0.0152|     * | 0.0241| 0.0182|      0| 0.0612|  Craie du Turonien sup. - Santonien productive
+     |       |       |       |       |       |       |       |       |       |       |
+   7 |      0|      0|      0|      0|      0|-0.0241|     * | 0.0241|      0| 2.21-5|  Craie du Turonien sup. - Santonien non productive
+     |       |       |       |       |       |       |       |       |       |       |
+   8 |      0|-3.89-7|      0|      0| -7.2-6|-0.0182|-0.0241|     * |      0|-0.0423|  Turonien moyen et inf.
+     |       |       |       |       |       |       |       |       |       |       |
+   9 |      0|      0|      0|      0|      0| 2.11-9|      0| 0.1059|      0| 0.1059|  Cenomanien
+     |       |       |       |       |       |       |       |       |       |       |
+  10 |      0|      0|      0|      0|      0|      0|      0|      0|      0|      0|  Calcaires carboniferes
+     |       |       |       |       |       |       |       |       |       |       |
+ ====|=======|=======|=======|=======|=======|=======|=======|=======|=======|=======|
+
+ Num | Contribution des couches ( > 0 si la couche exporte ; < 0 si elle reçoit)
+ Couc|     9 |    10 |Recharg| Total |
+ ====|=======|=======|=======|=======|
+     |       |       |       |       |
+   1 |      0|      0|      0|      0|  Alluvions et sables littoraux
+     |       |       |       |       |
+   2 |      0|      0|      0|      0|  Limons
+     |       |       |       |       |
+   3 |      0|      0|      0|      0|  Argiles de l'Ypresien
+     |       |       |       |       |
+   4 |      0|      0|      0|      0|  Sables du Thanetien
+     |       |       |       |       |
+   5 |      0|      0|      0|      0|  Argiles du Thanetien inf.
+     |       |       |       |       |
+   6 |-2.11-9|      0|      0|-2.11-9|  Craie du Turonien sup. - Santonien productive
+     |       |       |       |       |
+   7 |      0|      0|      0|      0|  Craie du Turonien sup. - Santonien non productive
+     |       |       |       |       |
+   8 |-0.1059|      0|      0|-0.1059|  Turonien moyen et inf.
+     |       |       |       |       |
+   9 |     * |      0|      0|      0|  Cenomanien
+     |       |       |       |       |
+  10 |      0|     * |      0|      0|  Calcaires carboniferes
+     |       |       |       |       |
+ ====|=======|=======|=======|=======|
+
+
+                Somme totale = -1.388E-17
+
+
+
+                ==================================================================
+                 Bilan de Débit du réseau de Rivières : Bilan global
+                ==================================================================
+   Bilan en unité de débit                 : Pas de temps n° 0 - t= 212.000 
+                               Entrant        Sortant        Net
+ Influence Extérieure     =      2.000          0.000          2.000
+(Influence Extér. Imposée =      2.000          0.000 )
+ Échange avec la Nappe    =     0.1440     -1.234E-02         0.1317
+ Débordement de Nappe     =     0.1847
+(Débits Résiduels         =  1.378E-03     -1.306E-05      1.365E-03 )
+ Exutoire(s)              =                    -2.318
+ ------------------------------------------------------------------------------
+ Bilan de Contrôle        = -3.844E-16  (Somme totale y compris résidus)
+ Somme Résidus Internes   =  1.391E-03  (Somme val. absolues des résidus)
+ Écart de bilan global    = -1.365E-03    (Entrées/sorties)
+ Débit résiduel maximal      =  1.079E-03 Tronçon : N°_Affl = 602 , N°_Tronç = 9
+                                          Col:  171 , Lig:  157 , Cou:   8
+
+                     Recharge du domaine maillé
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites   3.626E-03  --> *    0.000    * <--   0.000    Débit Imposé : Couche 1
+ Déborde.  -7.877E-04 <-- ***************
+                                I 
+                                V 
+                             -3.685E-03 
+                                I 
+                                V                       
+                             4.372E-05                      
+                                I                       
+                                V                       
+                          ***************
+ Limites   2.517E-04  --> *    0.000    * <--   0.000    Débit Imposé : Couche 2
+                          ***************
+                                I 
+                                V 
+                             -3.032E-04 
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites     0.000    --> *    0.000    * <--   0.000    Débit Imposé : Couche 3
+                          ***************
+                                ^ 
+                                I 
+                               0.000    
+                                ^ 
+                                I                       
+                             -1.231E-04                     
+                                ^                       
+                                I                       
+                          ***************
+ Limites   1.578E-02  --> *    0.000    * <--   0.000    Débit Imposé : Couche 4
+ Déborde.  -6.727E-04 <-- ***************
+                                I 
+                                V 
+                             -1.485E-02 
+                                I 
+                                V                       
+                             1.512E-02                      
+                                I                       
+                                V                       
+                          ***************
+ Limites   7.437E-07  --> *    0.000    * <--   0.000    Débit Imposé : Couche 5
+                          ***************
+                                I 
+                                V 
+                             -1.514E-02 
+                                I 
+                                V                       
+                             1.895E-02                      
+                                I                       
+                                V                       
+                          ***************
+ Limites    0.2030    --> *    0.000    * <--   0.000    Débit Imposé : Couche 6
+ Déborde.   -0.1342   <-- ***************
+                                ^ 
+                                I 
+                             4.229E-02  
+                                ^ 
+                                I                       
+                             -2.407E-02                     
+                                ^                       
+                                I                       
+                          ***************
+ Limites   -2.525E-05 <-- *    0.000    * <--   0.000    Débit Imposé : Couche 7
+                          ***************
+                                ^ 
+                                I 
+                             2.409E-02  
+                                ^ 
+                                I                       
+                             -4.232E-02                     
+                                ^                       
+                                I                       
+                          ***************
+ Limites    0.1953    --> *    0.000    * <--   0.000    Débit Imposé : Couche 8
+ Déborde.  -4.908E-02 <-- ***************
+                                I 
+                                V 
+                              -0.1059   
+                                I 
+                                V                       
+                              0.1059                        
+                                I                       
+                                V                       
+                          ***************
+ Limites    -0.1047   <-- *    0.000    * <--   0.000    Débit Imposé : Couche 9
+                          ***************
+                                ^ 
+                                I 
+                               0.000    
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites     0.000    --> *    0.000    * <--   0.000    Débit Imposé : Couche 10
+                          ***************
+
+
+                  Vérification des flux verticaux
+
+   Écart résiduel vertical = 2.789E-15 
+
+ -------------------------------------------------------------------------------
+  $ Pas de temps de modèle n° 1
+    Fin du pas de temps : 01/08/1990
+ -------------------------------------------------------------------------------
+
+     Début:    212.000  (=  1.832E+07 secondes =    212.000 jour(s))
+     Durée:      1.000  (=  8.640E+04 secondes =      1.000 jour(s))
+     Fin  :    213.000  (=  1.840E+07 secondes =    213.000 jour(s))
+
+ Libellé descriptif : Transi
+========================================================
+ Récapitulation de la Convergence du calcul de la Charge hydraulique
+ Sous  Itér   Var Moy   Var Maxi    Q_Résid   Var Débit    Nb_Itérat
+  Pas                   Itérat 1   Itérat 1   Débord Nap   internes
+    1    1  5.328E-03 -2.796E+00  1.613E+00 ( -3.3E-05  )    13
+    1    2  1.524E-03 -9.763E-01  6.069E-01 ( -1.1E-02 >)     8
+    1    3  3.415E-04 -3.452E-01  1.957E-01 ( -3.3E-03 >)     4
+    1    4  3.159E-05 -1.038E-01  7.125E-02 ( -9.1E-04  )     1
+========================================================
+
+      Écart maxi / Écart moyen = 3287.2
+
+ Une sous-relaxation pourrait éventuellement diminuer ce ratio
+   (ce ratio ne préjuge en rien la qualité de la convergence)
+ en particulier si la précision maximum est atteinte
+
+   Couche : Alluvions et sables littoraux
+ $ Bilan en unité de Débit couche  1 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =  3.971E-03
+ Débits Sortant /Charges Impos. =                -3.274E-04
+ Débits Entrant dans les Mailles=  2.860E-07
+ Débits Sortant des Mailles     =                -1.075E-05
+ Débit d'Échange par le Bas     =                -1.600E-02 ( +  8.502E-04
+                                                                -1.685E-02 )
+ Débit de Débordement/Suintement=                -7.823E-04
+ Débits Rivière -> Nappe        =  9.630E-04          0.000 (  9.630E-04 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -1.219E-02  (  3.997E-07  -1.219E-02)
+     Bilan de Contrôle          =  1.652E-16                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.104E-05                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global =  1.046E-05
+
+
+ Débit   Résiduel Maximal             =  4.210E-06 Col: 167 , Lig: 130
+ soit un Écart de Charge de           : -7.410E-06
+ Hauteur Résiduelle d'Erreur Maximale =  1.888E-04 Col: 189 , Lig: 124
+
+ 925 maille(s) quasi-dénoyée(s) dans la couche n° 1
+
+ 2 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 1
+
+
+   Couche : Limons
+ - Bilan en unité de Débit couche 2 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =  2.529E-04
+ Débits Sortant /Charges Impos. =                -1.114E-06
+ Débits Entrant dans les Mailles=  2.569E-07
+ Débits Sortant des Mailles     =                -2.972E-07
+ Débit d'Échange par le haut    =  5.450E-04                ( +  5.453E-04
+                                                                -3.220E-07 )
+ Débit d'Échange par le Bas     =                -1.241E-03 ( +  1.590E-04
+                                                                -1.400E-03 )
+ Débits Rivière -> Nappe        =  7.419E-06          0.000 (  7.419E-06 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -4.367E-04  (  6.841E-07  -4.374E-04)
+     Bilan de Contrôle          = -2.385E-17                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  5.541E-07                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global =  4.027E-08
+
+
+ Débit   Résiduel Maximal             =  2.531E-07 Col: 188 , Lig: 124
+ soit un Écart de Charge de           : -1.431E-03
+ Hauteur Résiduelle d'Erreur Maximale = -1.431E-03 Col: 188 , Lig: 124
+
+ 8876 maille(s) quasi-dénoyée(s) dans la couche n° 2
+
+
+   Couche : Sables du Thanetien
+ - Bilan en unité de Débit couche 4 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =  1.595E-02
+ Débits Sortant /Charges Impos. =                -1.706E-04
+ Débits Entrant dans les Mailles=  1.833E-04
+ Débits Sortant des Mailles     =                -1.851E-05
+ Débit d'Échange par le haut    =  9.581E-04                ( +  1.847E-03
+                                                                -8.889E-04 )
+ Débit d'Échange par le Bas     =                -3.801E-02 ( +  2.186E-05
+                                                                -3.803E-02 )
+ Débit de Débordement/Suintement=                -6.656E-04
+ Débits Rivière -> Nappe        =  2.853E-06     -4.402E-04 ( -4.373E-04 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -2.221E-02  (  4.042E-06  -2.221E-02)
+     Bilan de Contrôle          = -1.884E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  2.018E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -1.648E-04
+
+
+ Débit   Résiduel Maximal             =  1.167E-04 Col: 104 , Lig: 274
+ soit un Écart de Charge de           :  8.017E-03 (Gigogne 1)
+ Hauteur Résiduelle d'Erreur Maximale =  8.017E-03 Col: 104 , Lig: 274
+                                                   (Gigogne 1)
+
+ 1012 maille(s) quasi-dénoyée(s) dans la couche n° 4
+
+ 12 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 4
+
+
+   Couche : Argiles du Thanetien inf.
+ - Bilan en unité de Débit couche 5 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =  1.430E-06
+ Débits Sortant /Charges Impos. =                -6.737E-07
+ Débits Entrant dans les Mailles=  7.698E-07
+ Débits Sortant des Mailles     =                -2.448E-07
+ Débit d'Échange par le haut    =  1.553E-02                ( +  1.556E-02
+                                                                -3.065E-05 )
+ Débit d'Échange par le Bas     =                -1.797E-02 ( +  2.122E-05
+                                                                -1.799E-02 )
+ Débits Rivière -> Nappe        =  1.341E-04     -3.147E-05 (  1.026E-04 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -2.332E-03  (  3.076E-07  -2.332E-03)
+     Bilan de Contrôle          = -2.168E-18                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.015E-06                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -5.250E-07
+
+
+ Débit   Résiduel Maximal             =  6.670E-07 Col: 188 , Lig: 124
+ soit un Écart de Charge de           :  1.423E-02
+ Hauteur Résiduelle d'Erreur Maximale = -1.769E-02 Col: 106 , Lig: 272
+                                                   (Gigogne 1)
+
+ 2227 maille(s) quasi-dénoyée(s) dans la couche n° 5
+
+
+   Couche : Craie du Turonien sup. - Santonien productive
+ - Bilan en unité de Débit couche 6 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =     0.8371
+ Débits Sortant /Charges Impos. =                   -0.3421
+ Débits Entrant dans les Mailles=  1.671E-02
+ Débits Sortant des Mailles     =                    -1.578 (-1.628 Imposé)
+ Débits Manquant (Dénoy Pomp.)  =                           (  3.570E-02 ) ; 6 maille(s)
+ Débit d'Échange par le haut    =  5.619E-02                ( +  5.631E-02
+                                                                -1.218E-04 )
+ Débit d'Échange par le Bas     =  4.976E-02                ( +  7.447E-02
+                                                                -2.471E-02 )
+ Débit de Débordement/Suintement=                   -0.1198
+ Débits Rivière -> Nappe        =  1.091E-02        -0.1363 (    -0.1254 )
+ ------------------------------------------------------------------------------
+     Stockage                   =     -1.205  (  5.634E-05      -1.205)
+     Bilan de Contrôle          = -6.904E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  3.703E-02                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =  2.798E-06         -1.575 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -1.370E-02
+
+
+ Débit   Résiduel Maximal             =  1.444E-03 Col: 167 , Lig: 136
+ soit un Écart de Charge de           :  7.469E-03
+ Hauteur Résiduelle d'Erreur Maximale =  9.769E-02 Col: 175 , Lig: 152
+
+ 527 maille(s) quasi-dénoyée(s) dans la couche n° 6
+
+ >>> 5 pompage(s) dénoyé(s) dans la couche n° 6
+ >>>   avec un dénoyage maximum =     -19.076 unité de charge
+
+ 6 maille(s) ont une réduction de pompage dans la couche n° 6
+
+ 6 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 6
+
+
+   Couche : Craie du Turonien sup. - Santonien non productive
+ - Bilan en unité de Débit couche 7 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =  8.691E-05
+ Débits Sortant /Charges Impos. =                -6.440E-05
+ Débits Entrant dans les Mailles=  2.746E-04
+ Débits Sortant des Mailles     =                -2.826E-05
+ Débit d'Échange par le Haut    =                -3.151E-02 ( +  6.935E-05
+                                                                -3.158E-02 )
+ Débit d'Échange par le Bas     =  2.460E-02                ( +  2.465E-02
+                                                                -4.688E-05 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -6.638E-03  (  4.513E-08  -6.638E-03)
+     Bilan de Contrôle          = -6.158E-16                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  3.029E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -2.464E-04
+
+
+ Débit   Résiduel Maximal             =  8.664E-06 Col: 186 , Lig: 125
+ soit un Écart de Charge de           :  5.688E-03
+ Hauteur Résiduelle d'Erreur Maximale =  1.240E-02 Col: 67 , Lig: 235
+                                                   (Gigogne 1)
+
+ 1 maille(s) quasi-dénoyée(s) dans la couche n° 7
+
+
+   Couche : Turonien moyen et inf.
+ - Bilan en unité de Débit couche 8 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =     0.1957
+ Débits Sortant /Charges Impos. =                -3.705E-04
+ Débits Entrant dans les Mailles=  3.735E-05
+ Débits Sortant des Mailles     =                -1.110E-02 (-1.121E-02 Imposé)
+ Débit d'Échange par le Haut    =                -4.287E-02 ( +  2.469E-02
+                                                                -6.755E-02 )
+ Débit d'Échange par le Bas     =                   -0.1046 ( +  5.888E-02
+                                                                   -0.1635 )
+ Débit de Débordement/Suintement=                -4.840E-02
+ Débits Rivière -> Nappe        =  3.574E-04     -1.752E-03 ( -1.395E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -1.297E-02  (  2.886E-05  -1.300E-02)
+     Bilan de Contrôle          =  1.611E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.419E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000     -1.110E-02 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -3.550E-05
+
+
+ Débit   Résiduel Maximal             =  2.619E-05 Col: 164 , Lig: 157
+ soit un Écart de Charge de           :  8.848E-04
+ Hauteur Résiduelle d'Erreur Maximale = -1.726E-03 Col: 172 , Lig: 173
+
+ 48 maille(s) quasi-dénoyée(s) dans la couche n° 8
+
+ 3 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 8
+
+
+   Couche : Cenomanien
+ - Bilan en unité de Débit couche 9 : Pas de temps n° 1 - t= 213.000 ----
+
+ Débits Entrant /Charges Impos. =  5.048E-02
+ Débits Sortant /Charges Impos. =                   -0.1552
+ Débits Entrant dans les Mailles=  6.402E-05
+ Débits Sortant des Mailles     =                -2.964E-05
+ Débit d'Échange par le haut    =     0.1046                ( +     0.1635
+                                                                -5.888E-02 )
+ Débit d'Échange par le Bas     =      0.000                ( +      0.000
+                                                                     0.000 )
+ Débits Rivière -> Nappe        =      0.000     -2.050E-05 ( -2.050E-05 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -8.992E-05  (  9.593E-07  -9.088E-05)
+     Bilan de Contrôle          =  4.326E-15                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  9.366E-05                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -3.438E-05
+
+
+ Débit   Résiduel Maximal             =  2.423E-05 Col: 172 , Lig: 157
+ soit un Écart de Charge de           : -5.605E-05
+ Hauteur Résiduelle d'Erreur Maximale =  1.124E-03 Col: 171 , Lig: 156
+
+ 26 maille(s) quasi-dénoyée(s) dans la couche n° 9
+
+
+==============================================================================
+                              Bilan Global des débits : Pas de temps n° 1
+==============================================================================
+
+ - Bilan en unité de Débit : Pas de temps n° 1 - t= 213.000 -------------
+
+ Débits Entrant /Charges Impos. =      1.104
+ Débits Sortant /Charges Impos. =                   -0.4982
+ Débits Entrant dans les Mailles=  1.727E-02
+ Débits Sortant des Mailles     =                    -1.589 (-1.639 Imposé)
+ Débits Manquant (Dénoy Pomp.)  =                           (  3.570E-02 ) ; 6 maille(s)
+ Débit de Débordement/Suintement=                   -0.1697
+ Débits Rivière -> Nappe        =  1.237E-02        -0.1385 (    -0.1261 )
+ ------------------------------------------------------------------------------
+     Stockage                   =     -1.262  (  9.164E-05      -1.262)
+     Bilan de Contrôle          = -6.793E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  3.778E-02                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =  2.798E-06         -1.586 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -1.417E-02
+
+
+ Débit   Résiduel Maximal             =  1.444E-03 Col: 167 , Lig: 136 , Cou: 6
+ soit un Écart de Charge de           :  7.469E-03
+ Hauteur Résiduelle d'Erreur Maximale =  9.769E-02 Col: 175 , Lig: 152 , Cou: 6
+
+ 13642 maille(s) quasi-dénoyée(s)  au total
+
+ >>> 5 pompage(s) dénoyé(s) au total
+ >>>   avec un dénoyage maximum =     -19.076 unité de charge
+
+ 6 maille(s) ont une réduction de pompage au total
+
+ 23 maille(s) déborde(nt) ou suinte(nt) au total
+
+ Somme abs (Débits résiduels)   =  3.778E-02 Flux Total maxi = 2.445
+ d'où une convergence interne à :      1.545 %   d'erreur
+ Écart de bilan global          = -1.417E-02    (bouclage entrées/sorties
+                                                 avec les débits de pompage/injection calculés)
+ d'où une convergence globale à :    -0.5793 %   d'erreur
+
+
+
+         Débits échangés entre les 10 couches
+
+ Num | Contribution des couches ( > 0 si la couche exporte ; < 0 si elle reçoit)
+ Couc|     1 |     2 |     3 |     4 |     5 |     6 |     7 |     8 |Recharg| Total |
+ ====|=======|=======|=======|=======|=======|=======|=======|=======|=======|=======|
+     |       |       |       |       |       |       |       |       |       |       |
+   1 |     * |-5.45-4|      0|-8.71-4| -2.9-4|-0.0143|      0|      0|      0| -0.016|  Alluvions et sables littoraux
+     |       |       |       |       |       |       |       |       |       |       |
+   2 | 5.45-4|     * |      0|-8.74-5|-1.33-4|-1.02-3|      0| 1.98-7|      0|-6.96-4|  Limons
+     |       |       |       |       |       |       |       |       |       |       |
+   3 |      0|      0|     * |      0|      0|      0|      0|      0|      0|      0|  Argiles de l'Ypresien
+     |       |       |       |       |       |       |       |       |       |       |
+   4 | 8.71-4| 8.74-5|      0|     * |-0.0151|-0.0229|      0|      0|      0|-0.0371|  Sables du Thanetien
+     |       |       |       |       |       |       |       |       |       |       |
+   5 |  2.9-4| 1.33-4|      0| 0.0151|     * | -0.018|      0| 7.21-6|      0|-2.44-3|  Argiles du Thanetien inf.
+     |       |       |       |       |       |       |       |       |       |       |
+   6 | 0.0143| 1.02-3|      0| 0.0229|  0.018|     * | 0.0315| 0.0183|      0|  0.106|  Craie du Turonien sup. - Santonien productive
+     |       |       |       |       |       |       |       |       |       |       |
+   7 |      0|      0|      0|      0|      0|-0.0315|     * | 0.0246|      0|-6.91-3|  Craie du Turonien sup. - Santonien non productive
+     |       |       |       |       |       |       |       |       |       |       |
+   8 |      0|-1.98-7|      0|      0|-7.21-6|-0.0183|-0.0246|     * |      0|-0.0429|  Turonien moyen et inf.
+     |       |       |       |       |       |       |       |       |       |       |
+   9 |      0|      0|      0|      0|      0| 1.1-10|      0| 0.1046|      0| 0.1046|  Cenomanien
+     |       |       |       |       |       |       |       |       |       |       |
+  10 |      0|      0|      0|      0|      0|      0|      0|      0|      0|      0|  Calcaires carboniferes
+     |       |       |       |       |       |       |       |       |       |       |
+ ====|=======|=======|=======|=======|=======|=======|=======|=======|=======|=======|
+
+ Num | Contribution des couches ( > 0 si la couche exporte ; < 0 si elle reçoit)
+ Couc|     9 |    10 |Recharg| Total |
+ ====|=======|=======|=======|=======|
+     |       |       |       |       |
+   1 |      0|      0|      0|      0|  Alluvions et sables littoraux
+     |       |       |       |       |
+   2 |      0|      0|      0|      0|  Limons
+     |       |       |       |       |
+   3 |      0|      0|      0|      0|  Argiles de l'Ypresien
+     |       |       |       |       |
+   4 |      0|      0|      0|      0|  Sables du Thanetien
+     |       |       |       |       |
+   5 |      0|      0|      0|      0|  Argiles du Thanetien inf.
+     |       |       |       |       |
+   6 |-1.1-10|      0|      0|-1.1-10|  Craie du Turonien sup. - Santonien productive
+     |       |       |       |       |
+   7 |      0|      0|      0|      0|  Craie du Turonien sup. - Santonien non productive
+     |       |       |       |       |
+   8 |-0.1046|      0|      0|-0.1046|  Turonien moyen et inf.
+     |       |       |       |       |
+   9 |     * |      0|      0|      0|  Cenomanien
+     |       |       |       |       |
+  10 |      0|     * |      0|      0|  Calcaires carboniferes
+     |       |       |       |       |
+ ====|=======|=======|=======|=======|
+
+
+                Somme totale =  1.388E-17
+
+
+
+                ==================================================================
+                 Bilan de Débit du réseau de Rivières : Bilan global
+                ==================================================================
+   Bilan en unité de débit                 : Pas de temps n° 1 - t= 213.000 
+                               Entrant        Sortant        Net
+ Influence Extérieure     =      1.135          0.000          1.135
+(Influence Extér. Imposée =      1.135          0.000 )
+ Échange avec la Nappe    =     0.1385     -1.237E-02         0.1261
+ Débordement de Nappe     =     0.1697
+(Débits Résiduels         =  1.026E-03     -1.126E-05      1.015E-03 )
+ Exutoire(s)              =                    -1.432
+ ------------------------------------------------------------------------------
+ Bilan de Contrôle        =  9.136E-17  (Somme totale y compris résidus)
+ Somme Résidus Internes   =  1.037E-03  (Somme val. absolues des résidus)
+ Écart de bilan global    = -1.015E-03    (Entrées/sorties)
+ Débit résiduel maximal      =  9.725E-04 Tronçon : N°_Affl = 603 , N°_Tronç = 25
+                                          Col:   16 , Lig:  263 , Cou:   6
+                                          (sous-maillage  1)
+
+ ========================================= Pas de temps n° 1 - t= 213.000 
+
+  --- Rivières --- : Cumul des Volumes --- Dans le pas    Depuis le début de la simulation
+     Volume Influence Extérieure Entrant = 9.8103E+04         9.8103E+04
+  Volume (Influence Ext. Imposé Entrant) = 9.8103E+04         9.8103E+04
+   Volume Nappe -> Riv. (Entrée Rivière) = 1.1967E+04         1.1967E+04
+   Volume Riv. -> Nappe (Sortie Rivière) = -1069.             -1069.    
+      Volume par Débordement de la Nappe = 1.4659E+04         1.4659E+04
+                Volume par les Exutoires =-1.2375E+05        -1.2375E+05
+   Écart de Bilan de volume des Rivières = -87.68             -87.68    
+
+ ========================================= Pas de temps n° 1 - t= 213.000 
+
+ -Aquifère--- Cumul des Volumes  Eau   --- Dans le pas    Depuis le début de la simulation
+    Volume / Potentiels Imposés Entrants = 9.5347E+04         9.5347E+04
+    Volume / Potentiels Imposés Sortants =-4.3044E+04        -4.3044E+04
+         Volume Pompage (Imposé) Sortant =-1.4159E+05        -1.4159E+05
+     Volume Manquant (Dénoyage Pompages) =  3084.              3084.    
+        Volume Débordement ou Suintement =-1.4659E+04        -1.4659E+04
+                 Volume Stocké (Entrant) =  7.918              7.918    
+               Volume Déstocké (Sortant) =-1.0904E+05        -1.0904E+05
+     Volume Riv. -> Nappe (Entrée Nappe) =  1069.              1069.    
+     Volume Riv. <- Nappe (Sortie Nappe) =-1.1967E+04        -1.1967E+04
+             Écart de Bilan volume nappe = -2729.             -2729.    
+                                     (%) =  1.927              1.927    
+
+                     Recharge du domaine maillé
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites   3.644E-03  --> *  -1.219E-02 * <--   0.000    Débit Imposé : Couche 1
+ Déborde.  -7.823E-04 <-- ***************
+                                I 
+                                V 
+                             -1.600E-02 
+                                I 
+                                V                       
+                             5.450E-04                      
+                                I                       
+                                V                       
+                          ***************
+ Limites   2.518E-04  --> *  -4.367E-04 * <--   0.000    Débit Imposé : Couche 2
+                          ***************
+                                I 
+                                V 
+                             -1.241E-03 
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites     0.000    --> *    0.000    * <--   0.000    Débit Imposé : Couche 3
+                          ***************
+                                ^ 
+                                I 
+                               0.000    
+                                I 
+                                V                       
+                             9.581E-04                      
+                                I                       
+                                V                       
+                          ***************
+ Limites   1.578E-02  --> *  -2.221E-02 * <--   0.000    Débit Imposé : Couche 4
+ Déborde.  -6.656E-04 <-- ***************
+                                I 
+                                V 
+                             -3.801E-02 
+                                I 
+                                V                       
+                             1.553E-02                      
+                                I                       
+                                V                       
+                          ***************
+ Limites   7.560E-07  --> *  -2.332E-03 * <--   0.000    Débit Imposé : Couche 5
+                          ***************
+                                I 
+                                V 
+                             -1.797E-02 
+                                I 
+                                V                       
+                             5.619E-02                      
+                                I                       
+                                V                       
+                          ***************
+ Limites    0.4950    --> *   -1.205    * -->  -1.628    Débit Imposé : Couche 6
+ Déborde.   -0.1198   <-- ***************
+                                ^ 
+                                I 
+                             4.976E-02  
+                                ^ 
+                                I                       
+                             -3.151E-02                     
+                                ^                       
+                                I                       
+                          ***************
+ Limites   2.251E-05  --> *  -6.638E-03 * <--   0.000    Débit Imposé : Couche 7
+                          ***************
+                                ^ 
+                                I 
+                             2.460E-02  
+                                ^ 
+                                I                       
+                             -4.287E-02                     
+                                ^                       
+                                I                       
+                          ***************
+ Limites    0.1954    --> *  -1.297E-02 * --> -1.121E-02 Débit Imposé : Couche 8
+ Déborde.  -4.840E-02 <-- ***************
+                                I 
+                                V 
+                              -0.1046   
+                                I 
+                                V                       
+                              0.1046                        
+                                I                       
+                                V                       
+                          ***************
+ Limites    -0.1047   <-- *  -8.992E-05 * <--   0.000    Débit Imposé : Couche 9
+                          ***************
+                                ^ 
+                                I 
+                               0.000    
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites     0.000    --> *    0.000    * <--   0.000    Débit Imposé : Couche 10
+                          ***************
+
+
+                  Vérification des flux verticaux
+
+   Écart résiduel vertical = 4.940E-15 
+
+ -------------------------------------------------------------------------------
+  $ Pas de temps de modèle n° 2
+    Fin du pas de temps : 02/08/1990
+ -------------------------------------------------------------------------------
+
+     Début:    213.000  (=  1.840E+07 secondes =    213.000 jour(s))
+     Durée:      1.000  (=  8.640E+04 secondes =      1.000 jour(s))
+     Fin  :    214.000  (=  1.849E+07 secondes =    214.000 jour(s))
+
+
+                ==================================================================
+                 Bilan de Débit du réseau de Rivières : Bilan global
+                ==================================================================
+   Bilan en unité de débit                 : Pas de temps n° 2 - t= 214.000 
+                               Entrant        Sortant        Net
+ Influence Extérieure     =      1.132          0.000          1.132
+(Influence Extér. Imposée =      1.132          0.000 )
+ Échange avec la Nappe    =     0.1385     -1.237E-02         0.1261
+ Débordement de Nappe     =     0.1697
+(Débits Résiduels         =  4.686E-03     -1.050E-05      4.676E-03 )
+ Exutoire(s)              =                    -1.432
+ ------------------------------------------------------------------------------
+ Bilan de Contrôle        =  8.978E-17  (Somme totale y compris résidus)
+ Somme Résidus Internes   =  4.697E-03  (Somme val. absolues des résidus)
+ Écart de bilan global    = -4.676E-03    (Entrées/sorties)
+ Débit résiduel maximal      =  3.660E-03 Tronçon : N°_Affl = 501 , N°_Tronç = 65
+                                          Col:  114 , Lig:  275 , Cou:   5
+                                          (sous-maillage  1)
+
+ -------------------------------------------------------------------------------
+  $ Pas de temps de modèle n° 10958
+    Fin du pas de temps : 31/07/2020
+ -------------------------------------------------------------------------------
+
+     Début:  1.117E+04  (=  9.650E+08 secondes =  1.117E+04 jour(s))
+     Durée:      1.000  (=  8.640E+04 secondes =      1.000 jour(s))
+     Fin  :  1.117E+04  (=  9.651E+08 secondes =  1.117E+04 jour(s))
+
+     Hydrodynamique cumulée sur 31 Pas de temps de modèle
+     Début:  1.114E+04  (=  9.624E+08 secondes =  1.114E+04 jour(s))
+     Durée:     31.000  (=  2.678E+06 secondes =     31.000 jour(s))
+     Fin  :  1.117E+04  (=  9.651E+08 secondes =  1.117E+04 jour(s))
+ Itération : 11 => Coeff. de relaxation = .5000
+========================================================
+ Récapitulation de la Convergence du calcul de la Charge hydraulique
+ Sous  Itér   Var Moy   Var Maxi    Q_Résid   Var Débit    Nb_Itérat
+  Pas                   Itérat 1   Itérat 1   Débord Nap   internes
+    1    1  1.821E-01 -2.301E+01  5.740E+00 ( -9.7E-03 >)    50
+    1    2  5.868E-02 -1.612E+01  2.900E+00 ( -1.5E-01 >)    50
+    1    3  1.956E-02 -1.333E+01  9.266E-01 ( -5.8E-02 >)    31
+    1    4  6.859E-03 -5.418E+00  3.071E-01 ( -1.9E-02 >)    23
+    1    5  2.546E-03 -4.689E+00  1.070E-01 ( -6.5E-03 >)    15
+    1    6  8.843E-04 -4.000E+00  4.292E-02 ( -2.3E-03 >)     3
+    1    7  5.398E-04 -2.737E+00  2.370E-02 ( -2.7E-04  )     2
+    1    8  3.602E-04 -1.646E+00  1.667E-02 ( -9.3E-05  )     2
+    1    9  2.575E-04 -9.279E-01  1.329E-02 ( -9.5E-05  )     2
+    1   10  1.879E-04 -9.902E-01  1.149E-02 ( -4.3E-05  )     2
+    1   11  1.048E-04 -7.225E-01  9.917E-03 ( -7.0E-05  )     2
+    1   12  8.328E-05 -7.141E-01  8.754E-03 ( -5.4E-06  )     2
+========================================================
+
+      Écart maxi / Écart moyen = 8574.7
+
+ Une sous-relaxation pourrait éventuellement diminuer ce ratio
+   (ce ratio ne préjuge en rien la qualité de la convergence)
+ en particulier si la précision maximum est atteinte
+
+   Couche : Alluvions et sables littoraux
+ $ Bilan en unité de Débit couche  1 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =  1.467E-03
+ Débits Sortant /Charges Impos. =                -2.274E-03
+ Débits Entrant dans les Mailles=  4.221E-07
+ Débits Sortant des Mailles     =                -3.378E-07
+ Débit d'Échange par le Bas     =  3.697E-02                ( +  7.184E-02
+                                                                -3.487E-02 )
+ Débit de Recharge/Évaporation  =  1.786E-02
+ Débit de Débordement/Suintement=                -7.637E-02
+ Débits Rivière -> Nappe        =  2.908E-03          0.000 (  2.908E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -1.944E-02  (  2.038E-17  -1.944E-02)
+     Bilan de Contrôle          = -7.369E-15                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  7.600E-07                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -8.434E-08
+
+
+ Débit   Résiduel Maximal             =  9.465E-08 Col: 29 , Lig: 150
+ soit un Écart de Charge de           :  8.115E-04 (Gigogne 1)
+ Hauteur Résiduelle d'Erreur Maximale =  8.115E-04 Col: 29 , Lig: 150
+                                                   (Gigogne 1)
+
+ 540 maille(s) quasi-dénoyée(s) dans la couche n° 1
+
+ 21 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 1
+
+
+   Couche : Limons
+ - Bilan en unité de Débit couche 2 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =  5.580E-07
+ Débits Sortant /Charges Impos. =                -5.635E-03
+ Débits Entrant dans les Mailles=  1.483E-04
+ Débits Sortant des Mailles     =                -6.682E-05
+ Débit d'Échange par le Haut    =                -4.841E-03 ( +  1.701E-03
+                                                                -6.542E-03 )
+ Débit d'Échange par le Bas     =                   -0.1820 ( +  9.069E-03
+                                                                   -0.1910 )
+ Débit de Recharge/Évaporation  =  8.996E-02
+ Débit de Débordement/Suintement=                -5.748E-03
+ Débits Rivière -> Nappe        =  6.006E-03     -4.900E-06 (  6.001E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   =    -0.1022  (  5.330E-18     -0.1022)
+     Bilan de Contrôle          = -4.467E-16                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  2.151E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -8.143E-05
+
+
+ Débit   Résiduel Maximal             =  4.198E-05 Col: 173 , Lig: 127
+ soit un Écart de Charge de           : -7.351E-02
+ Hauteur Résiduelle d'Erreur Maximale =     0.4963 Col: 74 , Lig: 303
+                                                   (Gigogne 1)
+
+ 6342 maille(s) quasi-dénoyée(s) dans la couche n° 2
+
+ 254 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 2
+
+
+   Couche : Sables du Thanetien
+ - Bilan en unité de Débit couche 4 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =  1.978E-03
+ Débits Sortant /Charges Impos. =                -1.395E-02
+ Débits Entrant dans les Mailles=  5.599E-04
+ Débits Sortant des Mailles     =                -6.979E-04
+ Débit d'Échange par le haut    =  3.415E-02                ( +  3.948E-02
+                                                                -5.327E-03 )
+ Débit d'Échange par le Bas     =                -6.509E-02 ( +  8.461E-04
+                                                                -6.594E-02 )
+ Débit de Recharge/Évaporation  =  2.436E-02
+ Débit de Débordement/Suintement=                -4.968E-02
+ Débits Rivière -> Nappe        =      0.000     -3.043E-03 ( -3.043E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -7.141E-02  (  2.859E-16  -7.141E-02)
+     Bilan de Contrôle          = -2.403E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.258E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global =  1.380E-04
+
+
+ Débit   Résiduel Maximal             =  3.686E-04 Col: 174 , Lig: 127
+ soit un Écart de Charge de           :    -0.1876
+ Hauteur Résiduelle d'Erreur Maximale =    -0.2368 Col: 173 , Lig: 127
+
+ 27 maille(s) quasi-dénoyée(s) dans la couche n° 4
+
+ 318 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 4
+
+
+   Couche : Argiles du Thanetien inf.
+ - Bilan en unité de Débit couche 5 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =  1.654E-07
+ Débits Sortant /Charges Impos. =                -2.351E-03
+ Débits Entrant dans les Mailles=  1.147E-04
+ Débits Sortant des Mailles     =                -2.809E-05
+ Débit d'Échange par le haut    =  6.271E-02                ( +  6.383E-02
+                                                                -1.126E-03 )
+ Débit d'Échange par le Bas     =                   -0.1209 ( +  2.174E-03
+                                                                   -0.1230 )
+ Débit de Recharge/Évaporation  =  2.508E-02
+ Débit de Débordement/Suintement=                -2.767E-03
+ Débits Rivière -> Nappe        =  4.671E-07     -1.832E-03 ( -1.831E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -3.993E-02  (  9.132E-05  -4.003E-02)
+     Bilan de Contrôle          =  2.125E-17                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.427E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -8.656E-05
+
+
+ Débit   Résiduel Maximal             =  6.195E-05 Col: 156 , Lig: 147
+ soit un Écart de Charge de           :      6.096
+ Hauteur Résiduelle d'Erreur Maximale =      6.096 Col: 156 , Lig: 147
+
+ 259 maille(s) quasi-dénoyée(s) dans la couche n° 5
+
+ 34 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 5
+
+
+   Couche : Craie du Turonien sup. - Santonien productive
+ - Bilan en unité de Débit couche 6 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =     0.9732
+ Débits Sortant /Charges Impos. =                   -0.8601
+ Débits Entrant dans les Mailles=  6.059E-03
+ Débits Sortant des Mailles     =                    -1.036 (-1.051 Imposé)
+ Débits Manquant (Dénoy Pomp.)  =                           (  1.545E-02 ) ; 3 maille(s)
+ Débit d'Échange par le haut    =     0.2373                ( +     0.3082
+                                                                -7.094E-02 )
+ Débit d'Échange par le Bas     =  9.469E-04                ( +  6.193E-02
+                                                                -6.098E-02 )
+ Débit de Recharge/Évaporation  =     0.1502
+ Débit de Débordement/Suintement=                   -0.9280
+ Débits Rivière -> Nappe        =  1.867E-02        -0.6205 (    -0.6018 )
+ ------------------------------------------------------------------------------
+     Stockage                   =     -2.058  (  1.945E-08      -2.058)
+     Bilan de Contrôle          = -5.995E-15                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  6.285E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =  9.652E-06         -1.035 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -5.890E-03
+
+
+ Débit   Résiduel Maximal             =  1.675E-04 Col: 175 , Lig: 166
+ soit un Écart de Charge de           :     0.1986
+ Hauteur Résiduelle d'Erreur Maximale =     0.1986 Col: 175 , Lig: 166
+
+ 297 maille(s) quasi-dénoyée(s) dans la couche n° 6
+
+ >>> 3 pompage(s) dénoyé(s) dans la couche n° 6
+ >>>   avec un dénoyage maximum =      -7.835 unité de charge
+
+ 3 maille(s) ont une réduction de pompage dans la couche n° 6
+
+ 42 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 6
+
+
+   Couche : Craie du Turonien sup. - Santonien non productive
+ - Bilan en unité de Débit couche 7 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =  6.618E-05
+ Débits Sortant /Charges Impos. =                -6.990E-05
+ Débits Entrant dans les Mailles=  1.012E-04
+ Débits Sortant des Mailles     =                -1.778E-08
+ Débit d'Échange par le Haut    =                -2.489E-02 ( +  1.755E-04
+                                                                -2.507E-02 )
+ Débit d'Échange par le Bas     =  2.081E-02                ( +  2.110E-02
+                                                                -2.994E-04 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -3.987E-03  (  1.687E-08  -3.987E-03)
+     Bilan de Contrôle          = -2.689E-16                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  1.012E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -1.012E-04
+
+
+ Débit   Résiduel Maximal             =  2.886E-06 Col: 168 , Lig: 145
+ soit un Écart de Charge de           :  8.361E-05
+ Hauteur Résiduelle d'Erreur Maximale =  8.517E-05 Col: 169 , Lig: 145
+
+
+   Couche : Turonien moyen et inf.
+ - Bilan en unité de Débit couche 8 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =     0.1136
+ Débits Sortant /Charges Impos. =                -5.010E-02
+ Débits Entrant dans les Mailles=  2.487E-04
+ Débits Sortant des Mailles     =                -4.844E-03 (-4.848E-03 Imposé)
+ Débit d'Échange par le haut    =  4.766E-03                ( +  6.273E-02
+                                                                -5.797E-02 )
+ Débit d'Échange par le Bas     =                   -0.1116 ( +  7.100E-02
+                                                                   -0.1826 )
+ Débit de Recharge/Évaporation  =  1.363E-02
+ Débit de Débordement/Suintement=                   -0.1372
+ Débits Rivière -> Nappe        =  1.431E-03     -4.693E-03 ( -3.262E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   =    -0.1747  (  3.815E-03     -0.1785)
+     Bilan de Contrôle          =  7.522E-15                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  2.573E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000     -4.842E-03 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -2.467E-04
+
+
+ Débit   Résiduel Maximal             =  1.408E-05 Col: 159 , Lig: 155
+ soit un Écart de Charge de           :  3.505E-04
+ Hauteur Résiduelle d'Erreur Maximale =  9.581E-03 Col: 175 , Lig: 165
+
+ 19 maille(s) quasi-dénoyée(s) dans la couche n° 8
+
+ 23 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 8
+
+
+   Couche : Cenomanien
+ - Bilan en unité de Débit couche 9 : Pas de temps n° 10958 - t= 1.117E+04 ----
+
+ Débits Entrant /Charges Impos. =  3.681E-02
+ Débits Sortant /Charges Impos. =                   -0.1559
+ Débits Entrant dans les Mailles=  2.647E-04
+ Débits Sortant des Mailles     =                -3.080E-06
+ Débit d'Échange par le haut    =     0.1116                ( +     0.1826
+                                                                -7.100E-02 )
+ Débit d'Échange par le Bas     =      0.000                ( +      0.000
+                                                                     0.000 )
+ Débit de Recharge/Évaporation  =  5.302E-04
+ Débit de Débordement/Suintement=                -2.786E-04
+ Débits Rivière -> Nappe        =  1.172E-04     -1.128E-03 ( -1.010E-03 )
+ ------------------------------------------------------------------------------
+     Stockage                   = -7.970E-03  (  2.661E-05  -7.996E-03)
+     Bilan de Contrôle          = -3.991E-15                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  2.677E-04                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =      0.000          0.000 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -2.616E-04
+
+
+ Débit   Résiduel Maximal             =  2.135E-05 Col: 167 , Lig: 162
+ soit un Écart de Charge de           :  9.994E-05
+ Hauteur Résiduelle d'Erreur Maximale =  1.885E-04 Col: 159 , Lig: 154
+
+ 4 maille(s) quasi-dénoyée(s) dans la couche n° 9
+
+ 1 maille(s) déborde(nt) ou suinte(nt) dans la couche n° 9
+
+
+==============================================================================
+                              Bilan Global des débits : Pas de temps n° 10958
+==============================================================================
+
+ - Bilan en unité de Débit : Pas de temps n° 10958 - t= 1.117E+04 -------------
+
+ Débits Entrant /Charges Impos. =      1.127
+ Débits Sortant /Charges Impos. =                    -1.090
+ Débits Entrant dans les Mailles=  7.496E-03
+ Débits Sortant des Mailles     =                    -1.041 (-1.056 Imposé)
+ Débits Manquant (Dénoy Pomp.)  =                           (  1.545E-02 ) ; 3 maille(s)
+ Débit de Recharge/Évaporation  =     0.3217
+ Débit de Débordement/Suintement=                    -1.200
+ Débits Rivière -> Nappe        =  2.914E-02        -0.6312 (    -0.6021 )
+ ------------------------------------------------------------------------------
+     Stockage                   =     -2.478  (  3.933E-03      -2.481)
+     Bilan de Contrôle          = -3.456E-14                (Somme de tous les débits)
+ Débit Résiduel d'Erreur        =  8.528E-03                (Somme des valeurs absolues des débits résiduels)
+ Débits Internes significatifs  =  9.652E-06         -1.040 (calculés dans les mailles avec pompage ou injection)
+                   Bilan Global = -6.529E-03
+
+
+ Débit   Résiduel Maximal             =  3.686E-04 Col: 174 , Lig: 127 , Cou: 4
+ soit un Écart de Charge de           :    -0.1876
+ Hauteur Résiduelle d'Erreur Maximale =      6.096 Col: 156 , Lig: 147 , Cou: 5
+
+ 7488 maille(s) quasi-dénoyée(s)  au total
+
+ >>> 3 pompage(s) dénoyé(s) au total
+ >>>   avec un dénoyage maximum =      -7.835 unité de charge
+
+ 3 maille(s) ont une réduction de pompage au total
+
+ 693 maille(s) déborde(nt) ou suinte(nt) au total
+
+ Somme abs (Débits résiduels)   =  8.528E-03 Flux Total maxi = 3.977
+ d'où une convergence interne à :     0.2144 %   d'erreur
+ Écart de bilan global          = -6.529E-03    (bouclage entrées/sorties
+                                                 avec les débits de pompage/injection calculés)
+ d'où une convergence globale à :    -0.1642 %   d'erreur
+
+
+
+         Débits échangés entre les 10 couches
+
+ Num | Contribution des couches ( > 0 si la couche exporte ; < 0 si elle reçoit)
+ Couc|     1 |     2 |     3 |     4 |     5 |     6 |     7 |     8 |Recharg| Total |
+ ====|=======|=======|=======|=======|=======|=======|=======|=======|=======|=======|
+     |       |       |       |       |       |       |       |       |       |       |
+   1 |     * | 4.84-3|      0|-7.07-3|-4.94-3| 0.0441|      0|      0| 0.0179| 0.0548|  Alluvions et sables littoraux
+     |       |       |       |       |       |       |       |       |       |       |
+   2 |-4.84-3|     * |      0|-0.0271|-0.0119|-0.1422|      0|-7.91-4|   0.09|-0.0969|  Limons
+     |       |       |       |       |       |       |       |       |       |       |
+   3 |      0|      0|     * |      0|      0|      0|      0|      0|      0|      0|  Argiles de l'Ypresien
+     |       |       |       |       |       |       |       |       |       |       |
+   4 | 7.07-3| 0.0271|      0|     * |-0.0458|-0.0193|      0|      0| 0.0244|-6.58-3|  Sables du Thanetien
+     |       |       |       |       |       |       |       |       |       |       |
+   5 | 4.94-3| 0.0119|      0| 0.0458|     * |  -0.12|      0|-8.36-4| 0.0251|-0.0331|  Argiles du Thanetien inf.
+     |       |       |       |       |       |       |       |       |       |       |
+   6 |-0.0441| 0.1422|      0| 0.0193|   0.12|     * | 0.0249|-0.0239| 0.1502| 0.3885|  Craie du Turonien sup. - Santonien productive
+     |       |       |       |       |       |       |       |       |       |       |
+   7 |      0|      0|      0|      0|      0|-0.0249|     * | 0.0208|      0|-4.08-3|  Craie du Turonien sup. - Santonien non productive
+     |       |       |       |       |       |       |       |       |       |       |
+   8 |      0| 7.91-4|      0|      0| 8.36-4| 0.0239|-0.0208|     * | 0.0136| 0.0184|  Turonien moyen et inf.
+     |       |       |       |       |       |       |       |       |       |       |
+   9 |      0|      0|      0|      0|      0|-1.11-6|      0| 0.1116|  5.3-4| 0.1121|  Cenomanien
+     |       |       |       |       |       |       |       |       |       |       |
+  10 |      0|      0|      0|      0|      0|      0|      0|      0|      0|      0|  Calcaires carboniferes
+     |       |       |       |       |       |       |       |       |       |       |
+ ====|=======|=======|=======|=======|=======|=======|=======|=======|=======|=======|
+
+ Num | Contribution des couches ( > 0 si la couche exporte ; < 0 si elle reçoit)
+ Couc|     9 |    10 |Recharg| Total |
+ ====|=======|=======|=======|=======|
+     |       |       |       |       |
+   1 |      0|      0| 0.0179| 0.0179|  Alluvions et sables littoraux
+     |       |       |       |       |
+   2 |      0|      0|   0.09|   0.09|  Limons
+     |       |       |       |       |
+   3 |      0|      0|      0|      0|  Argiles de l'Ypresien
+     |       |       |       |       |
+   4 |      0|      0| 0.0244| 0.0244|  Sables du Thanetien
+     |       |       |       |       |
+   5 |      0|      0| 0.0251| 0.0251|  Argiles du Thanetien inf.
+     |       |       |       |       |
+   6 | 1.11-6|      0| 0.1502| 0.1502|  Craie du Turonien sup. - Santonien productive
+     |       |       |       |       |
+   7 |      0|      0|      0|      0|  Craie du Turonien sup. - Santonien non productive
+     |       |       |       |       |
+   8 |-0.1116|      0| 0.0136| -0.098|  Turonien moyen et inf.
+     |       |       |       |       |
+   9 |     * |      0|  5.3-4|  5.3-4|  Cenomanien
+     |       |       |       |       |
+  10 |      0|     * |      0|      0|  Calcaires carboniferes
+     |       |       |       |       |
+ ====|=======|=======|=======|=======|
+
+
+                Somme totale =  1.388E-17
+
+
+
+                ==================================================================
+                 Bilan de Débit du réseau de Rivières : Bilan global
+                ==================================================================
+   Bilan en unité de débit                 : Pas de temps n° 10958 - t= 1.117E+04 
+                               Entrant        Sortant        Net
+ Ruissellement superfic.  =  1.996E-03
+ Influence Extérieure     =      2.106          0.000          2.106
+(Influence Extér. Imposée =      2.106          0.000 )
+ Échange avec la Nappe    =     0.6312     -2.914E-02         0.6021
+ Débordement de Nappe     =      1.200
+(Débits Résiduels         =  2.658E-03     -1.480E-05      2.643E-03 )
+ Exutoire(s)              =                    -3.913
+ ------------------------------------------------------------------------------
+ Bilan de Contrôle        = -4.644E-16  (Somme totale y compris résidus)
+ Somme Résidus Internes   =  2.673E-03  (Somme val. absolues des résidus)
+ Écart de bilan global    = -2.643E-03    (Entrées/sorties)
+ Débit résiduel maximal      =  2.359E-04 Tronçon : N°_Affl = 181 , N°_Tronç = 1
+                                          Col:  158 , Lig:  143 , Cou:   6
+
+ ========================================= Pas de temps n° 10958 - t= 1.117E+04 
+
+  --- Rivières --- : Cumul des Volumes --- Dans le pas    Depuis le début de la simulation
+        Volume Ruissellement superficiel =  5345.             5.6477E+08
+     Volume Influence Extérieure Entrant = 5.6411E+06         1.9597E+09
+  Volume (Influence Ext. Imposé Entrant) = 5.6411E+06         1.9597E+09
+   Volume Nappe -> Riv. (Entrée Rivière) = 1.6906E+06         5.0120E+08
+   Volume Riv. -> Nappe (Sortie Rivière) =-7.8040E+04        -1.3613E+08
+      Volume par Débordement de la Nappe = 3.2142E+06         1.4910E+09
+                Volume par les Exutoires =-1.0480E+07        -4.3525E+09
+   Écart de Bilan de volume des Rivières = -7079.             2.8015E+07
+
+ ========================================= Pas de temps n° 10958 - t= 1.117E+04 
+
+ -Aquifère--- Cumul des Volumes  Eau   --- Dans le pas    Depuis le début de la simulation
+    Volume / Potentiels Imposés Entrants = 3.0189E+06         8.9579E+08
+    Volume / Potentiels Imposés Sortants =-2.9205E+06        -1.2293E+09
+         Volume Inject. (Imposé) Entrant =  0.000             4.3523E+05
+         Volume Pompage (Imposé) Sortant =-2.8280E+06        -1.2060E+09
+     Volume Manquant (Dénoyage Pompages) = 4.1388E+04         3.4289E+07
+        Volume Débordement ou Suintement =-3.2142E+06        -1.4910E+09
+                Volume Recharge maillage = 8.6151E+05         3.4450E+09
+                 Volume Stocké (Entrant) = 1.0534E+04         8.3151E+08
+               Volume Déstocké (Sortant) =-6.6463E+06        -7.4166E+08
+     Volume Riv. -> Nappe (Entrée Nappe) = 7.8040E+04         1.3613E+08
+     Volume Riv. <- Nappe (Sortie Nappe) =-1.6906E+06        -5.0120E+08
+             Écart de Bilan volume nappe =-1.7711E+04        -5.6996E+06
+                                     (%) = 0.2665             0.1654    
+
+                     Recharge du domaine maillé
+                                I 
+                                V                       
+                             1.786E-02                      
+                                I                       
+                                V                       
+                          ***************
+ Limites   -8.074E-04 <-- *  -1.944E-02 * <--   0.000    Débit Imposé : Couche 1
+ Déborde.  -7.637E-02 <-- ***************
+                                ^ 
+                                I 
+                             3.697E-02  
+                                ^ 
+                                I           Infiltration
+                             -4.841E-03      8.996E-02      
+                                ^                I      
+                                I                V      
+                          ***************
+ Limites   -5.635E-03 <-- *   -0.1022   * <--   0.000    Débit Imposé : Couche 2
+ Déborde.  -5.748E-03 <-- ***************
+                                I 
+                                V 
+                              -0.1820   
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites     0.000    --> *    0.000    * <--   0.000    Débit Imposé : Couche 3
+                          ***************
+                                ^ 
+                                I 
+                               0.000    
+                                I 
+                                V           Infiltration
+                             3.415E-02       2.436E-02      
+                                I                I      
+                                V                V      
+                          ***************
+ Limites   -1.197E-02 <-- *  -7.141E-02 * <--   0.000    Débit Imposé : Couche 4
+ Déborde.  -4.968E-02 <-- ***************
+                                I 
+                                V 
+                             -6.509E-02 
+                                I 
+                                V           Infiltration
+                             6.271E-02       2.508E-02      
+                                I                I      
+                                V                V      
+                          ***************
+ Limites   -2.350E-03 <-- *  -3.993E-02 * <--   0.000    Débit Imposé : Couche 5
+ Déborde.  -2.767E-03 <-- ***************
+                                I 
+                                V 
+                              -0.1209   
+                                I 
+                                V           Infiltration
+                              0.2373          0.1502        
+                                I                I      
+                                V                V      
+                          ***************
+ Limites    0.1131    --> *   -2.058    * -->  -1.051    Débit Imposé : Couche 6
+ Déborde.   -0.9280   <-- ***************
+                                ^ 
+                                I 
+                             9.469E-04  
+                                ^ 
+                                I                       
+                             -2.489E-02                     
+                                ^                       
+                                I                       
+                          ***************
+ Limites   -3.719E-06 <-- *  -3.987E-03 * <--   0.000    Débit Imposé : Couche 7
+                          ***************
+                                ^ 
+                                I 
+                             2.081E-02  
+                                I 
+                                V           Infiltration
+                             4.766E-03       1.363E-02      
+                                I                I      
+                                V                V      
+                          ***************
+ Limites   6.353E-02  --> *   -0.1747   * --> -4.848E-03 Débit Imposé : Couche 8
+ Déborde.   -0.1372   <-- ***************
+                                I 
+                                V 
+                              -0.1116   
+                                I 
+                                V           Infiltration
+                              0.1116         5.302E-04      
+                                I                I      
+                                V                V      
+                          ***************
+ Limites    -0.1191   <-- *  -7.970E-03 * <--   0.000    Débit Imposé : Couche 9
+ Déborde.  -2.786E-04 <-- ***************
+                                ^ 
+                                I 
+                               0.000    
+                                I 
+                                V                       
+                               0.000                        
+                                I                       
+                                V                       
+                          ***************
+ Limites     0.000    --> *    0.000    * <--   0.000    Débit Imposé : Couche 10
+                          ***************
+
+
+                  Vérification des flux verticaux
+
+   Écart résiduel vertical = -6.505E-15
+
+
+=====================================================================================
+ Au cours de toute la simulation hydrodynamique (calcul de la charge hydraulique) :
+ Erreur relative maximale de volume fluide (ou masse gaz) =      1.927 %
+                      correspondant à une erreur de débit = -3.158E-02
+                                               à la date  =    213.000 <=> 01/08/1990
+                                  au pas de temps numéro  =          1
+=====================================================================================
+
+
+===========================================================================================
+ Au cours de toute la simulation hydrodynamique (calcul de la charge hydraulique) :
+               Taux maximal de Non-Convergence Interne  =      2.190 %
+                     correspondant à un écart de débit  =  5.408E-02
+           (y compris les éventuels sous-pas de temps)
+       correspondant à un écart de volume (ou de masse) =    -0.6454 dans le pas de temps
+                                            à la date   =    243.000 <=> 31/08/1990
+                               au pas de temps numéro   =         31
+===========================================================================================
+
+=====================================================================================
+ Au cours de toute la simulation hydrodynamique (calcul de la charge hydraulique) :
+ il y a eu des pompages dénoyés.
+ => Dénoyage maximal =    -47.663 unités de charge.
+======================================================================================
+
+                  ==============================================================
+                   Temps CPU pour initialisat. en début des pas temps=     246.2
+                   (Somme des init. en début de chaque pas de temps)
+                  ==============================================================
+                   Temps CPU pour calcul de la Charge hydraulique    =    1364.7
+                  ==============================================================
+                   Temps CPU pour bilan de débit                     =      72.5
+                   Temps CPU pour sauvegarde des grilles             =     477.5
+                  ==============================================================
+                   Temps CPU pour bilan Hydroclimatique              =       0.1
+                  ==============================================================
+                  ==============================================================
+                   Temps CPU pour Routage dans les Rivières          =       9.6
+                  ==============================================================
+                   Temps CPU pour solveur hydrodynamique             =     296.2
+                  ==============================================================
+                   Temps CPU pour calcul total (hors initialisation) =    4384.7 (  1.2 h)
+
+                  (Temps CPU pour calcul total                       =    4390.3 (  1.2 h))
