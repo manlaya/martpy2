@@ -120,20 +120,6 @@ def extract_layer_transfers(
     dfs.index.names = ['time', 'layer']
     dfs.columns.names = ['destination']
 
-    # turn column index into categorical to make sure order will be
-    # preserved in dimension of xarray dataset
-    dfs.index = dfs.index.set_levels(
-        pd.Categorical(
-            dfs.index.levels[1], categories=dfs.index.levels[1], ordered=True
-        ),
-        level=1
-    )
-
-    dfs.columns = pd.Index(
-        pd.Categorical(dfs.columns, categories=dfs.columns, ordered=True),
-        name=dfs.columns.name
-    )
-
     # split into two dataframes for layer transfers and for recharge
     dfs_lyr = dfs.iloc[:, :-1]
     dfs_rch = dfs.iloc[:, -1]
@@ -143,9 +129,19 @@ def extract_layer_transfers(
     dfs_lyr = dfs_lyr.set_index('destination', append=True)
 
     # convert to xarray
-    ds = xr.merge(
-        [dfs_lyr.to_xarray(), dfs_rch.to_xarray()]
+    ds_lyr = dfs_lyr.to_xarray()
+    ds_rch = dfs_rch.to_xarray()
+
+    # # explicitly restore numerical ordering for dimensions
+    ds_lyr = ds_lyr.reindex(
+        layer=sorted(ds_lyr.layer.values, key=int),
+        destination=sorted(ds_lyr.destination.values, key=int)
     )
+    ds_rch = ds_rch.reindex(
+        layer=sorted(ds_rch.layer.values, key=int)
+    )
+
+    ds = xr.merge([ds_lyr, ds_rch])
 
     if netcdf_file is not None:
         ds.to_netcdf(netcdf_file)
