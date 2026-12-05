@@ -105,7 +105,7 @@ commands = [
 # hack: force pandas 3 even if a dep installed pandas 2
 # this is needed as long as gridmarthe force pandas < 3.0
 # as tox order is: deps (pandas3), package_deps (gm, so pandas2), package --no-deps
-# this allow to add pandas 3 install before running pytest but after all prev steps
+# this allows to add pandas 3 install before running pytest but after all prev steps
 commands_pre = [["python3", "-m", "pip", "install" , "pandas>=3"]]
 
 [tool.tox.env.doctest]
@@ -126,12 +126,12 @@ checks = [
     "ES01",
 ]
 # remember to use single quotes for regex in TOML
-exclude = [  # don't report on objects that match any of these regex
+exclude = [  # don't report on objects that match any of these regexes
     '\.undocumented_method$',
     '\.__repr__$',
     '^_.*',  # private members
 ]
-exclude_files = [ # don't process filepaths that match these regex
+exclude_files = [ # don't process filepaths that match these regexes
     '^tests/.*',
     '^module/gui.*',
 ]
