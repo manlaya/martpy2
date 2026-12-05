@@ -16,20 +16,20 @@ def getattr_nested(some_dict, key, key2=None):
         - if it is a list, it is a list of keys in the order of nested keys
     key2 : str, optional
         the second level key to get, by default None
-    
+
     Returns
     -------
         the value of the nested key
-    
+
     Raises
     ------
     KeyError
         if key does not contains a separator
-    
+
     ValueError
         if one key or subkey does not return a dictionary
         (eg if first key return a list)
-    
+
     Example
     -------
     >>> getattr_nested({'a': {'b': 1}}, 'a/b')
@@ -43,7 +43,7 @@ def getattr_nested(some_dict, key, key2=None):
     2
     """
     from copy import deepcopy
-    
+
     # set list of nested keys
     if '/' in key:
         _key = key.split('/')
@@ -58,7 +58,7 @@ def getattr_nested(some_dict, key, key2=None):
             'key must be a string or a list of strings; '
             'or key and key2 must be strings'
         )
-    
+
     _dict = deepcopy(some_dict)  # ensure that the original dict is untouched
 
     for k in _key[:-1]:

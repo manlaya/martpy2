@@ -333,8 +333,8 @@ def _envelope(xy, start, sel, centre, offset_m=0.0, min_width=5.0,
     the other -- so no pathline can fall outside it.  A line whose two paths
     finish more than `gap_factor` times the median gap apart (or `max_gap`
     metres) has split around a stagnation point and is not filled.
-    
-    
+
+
     """
     from shapely.geometry import LineString, Polygon
 
@@ -924,7 +924,7 @@ class Trajectory:
 
         Returns the :class:`CaptureZone`, also kept as ``self.capture``.
         """
-        import geopandas as gpd 
+        import geopandas as gpd
 
         recs, geoms = [], []
         for k, key in self._select(id):
