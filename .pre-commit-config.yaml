@@ -16,7 +16,7 @@ repos:
         exclude: '.*\.bat'   # future, if applied to other files than *.py
         description: Forces to replace line ending by the UNIX 'lf' character.
       - id: check-added-large-files
-        args: ['--maxkb=10000']  # Sets the limit to 10MB
+        args: ['--maxkb=10000', '--enforce-all']  # Sets the limit to 10MB
       - id: check-yaml
       - id: check-toml
       # - id: check-case-conflict
