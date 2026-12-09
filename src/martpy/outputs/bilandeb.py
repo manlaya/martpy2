@@ -35,7 +35,7 @@ def extract_layer_transfers(
     <xarray.Dataset> Size: 3kB
     Dimensions:      (time: 3, layer: 10, destination: 10)
     Coordinates:
-      * time         (time) int64 24B 0 1 2
+      * time         (time) datetime64[ns] 24B 1990-07-31 1990-08-01 2020-07-31
       * layer        (layer) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
       * destination  (destination) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
     Data variables:
@@ -51,7 +51,7 @@ def extract_layer_transfers(
     <xarray.Dataset> Size: 3kB
     Dimensions:      (time: 3, layer: 10, destination: 10)
     Coordinates:
-      * time         (time) int64 24B 0 1 2
+      * time         (time) datetime64[ns] 24B 1990-07-31 1990-08-01 2020-07-31
       * layer        (layer) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
       * destination  (destination) <U2 80B '1' '2' '3' '4' '5' '6' '7' '8' '9' '10'
     Data variables:
@@ -62,36 +62,36 @@ def extract_layer_transfers(
     with open(marthe_file, 'r', encoding='cp1252') as f:
         txt = f.read()
 
-    # find all dates
+    # find all time steps containing layer transfer tables
+    steps_with_table = re.compile(
+        r'(?s)Pas de temps de modèle n°\s*(?P<step>\d+)'
+        r'(?:(?!Pas de temps de modèle n°|Date calendaire|Fin du pas).)*?'  # gap, only any of these 3 is a wall
+        r'(?:(?:Date calendaire|Fin du pas(?: de temps)?)\s*:\s*(?P<date>\d{2}/\d{2}/\d{4}))?'
+        r'(?:(?!Pas de temps de modèle n°|Date calendaire|Fin du pas).)*?'  # gap, only any of these 3 is a wall
+        r'Débits échangés entre les (?P<n_layers>\d+) couches\n\n'
+        r'(?P<table>.*?)\n\s*Somme totale'
+    )
+
+    steps = []
     dates = []
-
-    dates.extend(
-        re.compile('Date calendaire : ([0-9]{2}/[0-9]{2}/[0-9]{4})').findall(txt)
-    )
-    dates.extend(
-        re.compile('Fin du pas : ([0-9]{2}/[0-9]{2}/[0-9]{4})').findall(txt)
-    )
-
-    dates = pd.to_datetime(dates, format='%d/%m/%Y')
-
-    # find all blocks containing layer transfer tables
-    re_blocks = (
-        "Débits échangés entre les [0-9]* couches"
-        "\n\n((?s:.)*?)\n                Somme totale"
-    )
-
-    blocks = re.compile(re_blocks).findall(txt)
-
-    re_parts = (
-        r" Num \| Contribution des couches \( > 0 si la couche "
-        r"exporte ; < 0 si elle reçoit\)" + "\n" + "((?s:.)*?)" + "\n\n"
-    )
-
+    n_layers = None
     dfs = []
 
-    for t, block in enumerate(blocks):
+    for step_with_table in steps_with_table.finditer(txt):
+        # # register number and date for timestep if found
+        steps.append(step_with_table['step'])
+        if step_with_table['date'] is not None:
+            dates.append(step_with_table['date'])
+
+        # retrieve number of layers stated above table
+        n_layers = int(step_with_table['n_layers'])
+
         # find all parts of the layer transfer table
-        parts = re.compile(re_parts).findall(block)
+        parts = re.compile(
+            r" Num \| Contribution des couches \( > 0 si la couche "
+            r"exporte ; < 0 si elle reçoit\)\n"
+            r"((?s:.)*?)(?:\n\n|\s*\Z)" # gap between table parts | end-of-capture
+        ).findall(step_with_table['table'])
 
         # process and clean layer transfer table
         df = None
@@ -140,11 +140,11 @@ def extract_layer_transfers(
 
     # merge all blocks
     if len(dates) == len(dfs):
-        dfs = pd.concat(dfs, keys=dates)
+        dfs = pd.concat(dfs, keys=pd.to_datetime(dates, format='%d/%m/%Y'))
     else:
         # if the number of dates found is different from the number
         # of transfer blocks, do not use dates and use range instead
-        dfs = pd.concat(dfs, keys=range(len(dfs)))
+        dfs = pd.concat(dfs, keys=pd.to_numeric(steps))
 
     # rename axes
     dfs.index.names = ['time', 'layer']
@@ -161,6 +161,14 @@ def extract_layer_transfers(
     # convert to xarray
     ds_lyr = dfs_lyr.to_xarray()
     ds_rch = dfs_rch.to_xarray()
+
+    # check that transfers is a square matrix with number of layers as order
+    for coord in ['layer', 'destination']:
+        if ds_lyr[coord].size != n_layers:
+            print(ds_lyr[coord].size, n_layers)
+            raise RuntimeError(
+                "parsing failed to retrieve some layers from tables"
+            )
 
     # # explicitly restore numerical ordering for dimensions
     ds_lyr = ds_lyr.reindex(
