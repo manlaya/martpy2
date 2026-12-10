@@ -94,6 +94,7 @@ deps = [
     { replace = "if", condition = "factor.pandas2", then = ["pandas>=2.0,<3"], extend = true },
     { replace = "if", condition = "factor.pandas3", then = ["pandas>=3.0,<4"], extend = true },
 ]
+pass_env = ["Bin_Marthe"]
 # change of security with tox >= 4: explicitely allow external commands
 allowlist_externals = ["python3", "pytest"]
 commands = [

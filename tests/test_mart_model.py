@@ -16,10 +16,9 @@ import xarray as xr
 # Assuming tests are run from the project root
 MODEL_DIR = os.path.abspath('tests/data/mart_hallue')
 MODEL_FILE = os.path.join(MODEL_DIR, 'hallue.rma')
-if platform.system() == 'Windows':
-    MARTBIN = Path.home() / 'AppData' / 'Local' / 'Programs' / 'Marthe' / 'bin' / 'Marth_R8.exe'
-else:
-    MARTBIN = Path.home() / '.local' / 'bin' / 'marthe'
+MARTBIN = mart.get_martbin(raise_error=False)
+if not MARTBIN:
+    MARTBIN = ''
 
 
 def test_instantiate_model():
@@ -153,5 +152,4 @@ def test_run_model():
 
 if __name__ == '__main__':
     test_instantiate_model()
-    test_load_model_inputs()
     test_get_outputs()
