@@ -1,0 +1,8 @@
+# Track changes in the authorship of the code (mails/names of authors)
+# harmonize in git log. See https://git-scm.com/docs/gitmailmap
+# DisplayName <displaymail> [username_to_fix] <mail@to.fix>
+Adrien Manlay <manlaya@proton.me> <a.manlay@brgm.fr>
+Adrien Manlay <manlaya@proton.me> manlaya <a.manlay@brgm.fr>
+Simon Magne <magne.simon1@gmail.com> s.magne <s.magne@brgm.fr>
+Simon Magne <magne.simon1@gmail.com> simon-brgm <s.magne@brgm.fr>
+Simon Magne <magne.simon1@gmail.com> iziodos96 <magne.simon1@gmail.com>

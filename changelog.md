@@ -107,7 +107,7 @@ See merge request [!15](https://gitlab.com/brgm/hydrogeological-modelling/marthe
         * create from file/ from template,
         * getter/setter for project files
     * `MartModel`:
-        * create object to control a model, inherit from projet file
+        * create object to control a model, inherit from project file
         * add getter for outputs,
         * add setter for batch file,
         * add run method (requires and installation of marthe)
@@ -125,7 +125,7 @@ See merge request [!15](https://gitlab.com/brgm/hydrogeological-modelling/marthe
 - Numeric type was forced in zone/cell actions ; this is removed for cases with '*' and ':' (special char in Marthe)
 - Fix writing opt_list_mail in pastp/mart; add drop dups in add times
 - fix: #2 cell coordinate not filled with grids if xy is not a cell center ([#2](https://gitlab.com/brgm/hydrogeological-modelling/marthe-tools/martpy/-/work_items/2))
-- Fix: histo bad writer lenght for coordinates + error reading scientific notation
+- Fix: histo bad writer length for coordinates + error reading scientific notation
 - add parsing of empty value in mart file (should be set to default ?)
 - Fix: add parsing parameter with special char, and multiphase par + misc
 - add: parsing of special char in variable for parameters line
