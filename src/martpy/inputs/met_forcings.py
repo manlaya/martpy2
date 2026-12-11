@@ -48,7 +48,7 @@ def write_met_forcings(df, fname):
     df = df.copy().reset_index()
     # reorder cols to make date the last one, ignored by marthe
     df = df[list(cols) + [date_col]]
-    # write with a '#' at the begining of file, for marthe
+    # write with a '#' at the beginning of file, for marthe
     with open(fname, mode="w", newline='') as f:
         f.write("# ")
         df.to_csv(

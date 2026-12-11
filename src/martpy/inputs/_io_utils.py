@@ -142,7 +142,7 @@ def _parse_parameter_line(line, verbose=False):
     Returns
     -------
     dict
-        Dictionnary containing variables and values of parameter line
+        Dictionary containing variables and values of parameter line
     """
     parsed_params = {}
 
@@ -301,9 +301,9 @@ def _build_parameter_line(variable, action, **kwargs):
     variable : str
         Variable to edit. Possible values are all the variable of MARTHE
     action : str
-        Geometry. Possible values are in ACTIONS_FMT dictionnary keys.
+        Geometry. Possible values are in ACTIONS_FMT dictionary keys.
     kwargs : dict
-        Other options depending on the typ. See ACTIONS_FMT and EDITIONS dictionnaries.
+        Other options depending on the typ. See ACTIONS_FMT and EDITIONS dictionaries.
 
     Returns
     -------
@@ -323,13 +323,13 @@ def _build_parameter_line(variable, action, **kwargs):
     var_type = '{0}/{1}/{2}'.format(id_grid, variable, action)
     kwargs = _format_params_for_writer(kwargs)
 
-    # Case we have a time serie file after a modification
+    # Case we have a time series file after a modification
     # this does not concern actions with file required
     filename = kwargs.get('transient_file_path', '')
     if filename != '' and action not in ['FICH_METE', 'GRILLE', 'FICHIER', 'LIST_MAIL']:
         filename = ' File= {0}'.format(filename)
 
-    # Case we select a specific column in a tabular time serie file
+    # Case we select a specific column in a tabular time series file
     file_col = kwargs.get('data_column_index', '')
     if file_col != '' and int(file_col) == 1:
         file_col = ''  # force to remove file_col, useless with (default) = 1
@@ -370,7 +370,7 @@ def _build_parameter_block(dict_param, write_ext_files=False, mode='str', **kwar
     ----------
 
     dict_param : dict
-        dictionnary of parameters to write as a block (init param, modin, timestep),
+        dictionary of parameters to write as a block (init param, modin, timestep),
         as read with :py:func:`_parse_parameter_block`.
     write_ext_files : bool, optional
         Option to write modin as external files. Default is False: modin instructions

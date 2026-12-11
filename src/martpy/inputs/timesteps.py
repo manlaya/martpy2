@@ -80,8 +80,8 @@ def _subset_times(times, step=1, freq='Y', day=1, month=8):
 
     Parameters
     ----------
-    times : pd.Serie
-        serie with timestamp
+    times : pd.Series
+        series with timestamp
     step : int (istep) or datetime
         when to start subset
     freq : str
@@ -290,7 +290,7 @@ class MartTimeSteps:
         Returns
         -------
         dict
-            dictionnary of actions for the timestep(s) requested.
+            dictionary of actions for the timestep(s) requested.
 
         Examples
         --------
@@ -858,7 +858,7 @@ def _action_matches_filters(action_dict, action, kwargs):
 
 def _convert_date_to_str_iso(date):
     """ Convert datetime to str, leave int/float unchanged.
-    used for to create/match key in actions dictionnary
+    used for to create/match key in actions dictionary
     """
     if isinstance(date, (int, float)):
         return date
@@ -946,7 +946,7 @@ def _build_timestep(istep, date, dactions, write_ext_files=False, lang='fr', **k
     date : datetime object or pd.Timestamp
         corresponding date for current timestep.
     dactions : dict
-        dictionnary containing actions for current timestep.
+        dictionary containing actions for current timestep.
         Keys are string dates in iso format (YYYY-MM-DDTHH:MM:SS)
     write_ext_files : bool, optional
         Option to write modin as external files. Default is False: modin instructions
@@ -985,7 +985,7 @@ def _build_pastp(dates, dactions, write_ext_files, lang='fr', **kwargs):
     dates : list of datetime or pd.Series
         Dates of Marthe time steps.
     dactions : dict
-        dictionnary containing actions for all timesteps.
+        dictionary containing actions for all timesteps.
         Keys are string dates in iso format (YYYY-MM-DDTHH:MM:SS)
     write_ext_files : bool, optional
         Write external files (e.g. `.modin` file), by default False

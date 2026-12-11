@@ -10,7 +10,7 @@ from argparse import ArgumentParser, RawDescriptionHelpFormatter
 _copyleft = """
     {program}  Copyright (C) {year}  {name_of_author_for_copyright}.
     This program comes with ABSOLUTELY NO WARRANTY.
-    This is free software, see GNU General Public Lisence v3 for copying.
+    This is free software, see GNU General Public License v3 for copying.
 """.format(program='martpy', year='2025-', name_of_author_for_copyright='BRGM')
 
 
@@ -30,7 +30,7 @@ def read_toml(ftoml: str, encoding='utf-8'):
         with open(ftoml, 'rb', encoding=encoding) as f:
             params = tomllib.load(f)
     else:
-        import toml  # external dependancy
+        import toml  # external dependency
         with open(ftoml, 'r', encoding='utf-8') as f:
             params = toml.load(f)
     return params

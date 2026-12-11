@@ -9,7 +9,7 @@ def getattr_nested(some_dict, key, key2=None):
     Parameters
     ----------
     some_dict : dict
-        a nested dictionnary to query
+        a nested dictionary to query
     key : str or list
         the key(s) to get :
         - if it is a string, it can be a nested key separated by '/' or '.'

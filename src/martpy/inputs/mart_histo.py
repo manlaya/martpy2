@@ -272,7 +272,7 @@ class MartHisto(pd.DataFrame):
             - mode: mode of the observation (XCOO, GRID, etc.)
             - x, y or col, row: coordinates of the observation
             - layer: layer of the observation
-            - interp: wether the simulation extracted at obs location is
+            - interp: whether the simulation extracted at obs location is
               interpolated or not
 
         Returns
@@ -344,7 +344,7 @@ def read_histo_file(histo_file, encoding='ISO-8859-1', verbose=False,
         - mode: mode of the observation (XCOO, GRID, etc.)
         - x, y or col, row: coordinates of the observation
         - layer: layer of the observation
-        - interp: wether the simulation extracted at obs location is
+        - interp: whether the simulation extracted at obs location is
         interpolated or not
     """
     with open(histo_file, encoding=encoding) as f:
@@ -465,9 +465,9 @@ def _build_histo_line(
         raise NotImplementedError('Lake in histo file are not yet supported.')
     else:
         raise ValueError(
-            'Unknown `mode` for marthe time serie writer (*.histo). '
-            'Valid modes are: MAIL or CELL (cell), XCOO (coordinates with interpolation)'
-            'or COOR (xy without interpolation). AFFL for river.'
+            'Unknown `mode` for marthe time series writer (*.histo). '
+            'Valid modes are: MAIL or CELL (cell), XCOO (coordinates with '
+            'interpolation) or COOR (xy without interpolation). AFFL for river.'
         )
 
     if obs is not None and not pd.isna(obs):

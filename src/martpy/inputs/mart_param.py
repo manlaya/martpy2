@@ -32,7 +32,7 @@ class MartParams:
         Parameters
         ----------
         **params : dict
-            nested dictionnary with marthe parameters by block, see
+            nested dictionary with marthe parameters by block, see
             :py:func:`read_general_parameters` outputs format
         """
         for k, v in params.items():
@@ -173,7 +173,7 @@ def read_general_parameters(mart_file):
     Returns
     -------
     dict :
-        nested dictionnary with general parameters by block
+        nested dictionary with general parameters by block
 
     Example
     -------

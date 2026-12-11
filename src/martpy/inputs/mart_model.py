@@ -272,11 +272,11 @@ class MartModel(MartProject):
         mart_variables = get_mart_variables()
         files = self.get_files()
         for var, file in files.items():
-            serie = mart_variables.loc[mart_variables['ext'] == var, :]
+            series = mart_variables.loc[mart_variables['ext'] == var, :]
             if isinstance(file, str):
-                if serie['is_grid'].item():
+                if series['is_grid'].item():
                     continue
-                self._load_var(serie['code_var_fr'].item(), file)
+                self._load_var(series['code_var_fr'].item(), file)
             elif isinstance(file, float):
                 continue
 
@@ -292,9 +292,9 @@ class MartModel(MartProject):
         mart_variables = get_mart_variables()
         files = self.get_files()
         for varname, file in files.items():
-            serie = mart_variables.loc[mart_variables['ext'] == varname, :]
-            code_var = serie['code_var_fr'].item()
-            if not serie['is_grid'].item() :
+            series = mart_variables.loc[mart_variables['ext'] == varname, :]
+            code_var = series['code_var_fr'].item()
+            if not series['is_grid'].item() :
                 continue
             self._load_grid(code_var, file, **kwargs)
 
@@ -421,10 +421,10 @@ class MartModel(MartProject):
         path = Path(fileout).parent
 
         for ext, file in self.get_files().items():
-            serie = mart_variables.loc[mart_variables['ext'] == ext, :]
-            varname = serie['code_var_fr'].item()
+            series = mart_variables.loc[mart_variables['ext'] == ext, :]
+            varname = series['code_var_fr'].item()
 
-            if serie['is_grid'].item() and isinstance(file, str):
+            if series['is_grid'].item() and isinstance(file, str):
                 current_file = str(path / file)
                 if self.to_marthe_grid(fileout=current_file,
                                     varname=varname,

@@ -61,7 +61,7 @@ def count_days(df):
 
 
 def create_marthe_io(ts, date_deb=None, date_fin=None, timestep='D', unit='mm/d'):
-    """ Create time serie for marthe """
+    """ Create time series for marthe """
     ts = ts.copy()[date_deb:date_fin]
     cols = list(ts.columns)
     ts.reset_index(inplace=True)
@@ -115,7 +115,7 @@ def resample_10D(ts, func='sum', labels=['1', '11', '21']):
     return grp
 
 
-def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
+def build_df_obs_sim(dfobs, dfsim, thresh=None, mode='head'):
     """ Build Obs and Sim DataFrame
 
     Obs are merged on sim timesteps following different rules (according to Marthe
@@ -127,7 +127,7 @@ def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
     -----
 
     If multiple obs or multiple sim columns (e.g. for different observation sites),
-    it is recommended to apply this function in a loop. Resutls are not consistent
+    it is recommended to apply this function in a loop. Results are not consistent
     when multiple columns are provided with NaNs, because of pd.merge_asof behavior.
 
     Parameters
@@ -138,12 +138,12 @@ def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
     dfsim : pd.Dataframe
         simulated values, with datetime index.
 
-    tresh : pd.Timedelta, optionnal
-        if provided, setup a time treshold to look for observation data on
+    tresh : pd.Timedelta, optional
+        if provided, setup a time threshold to look for observation data on
         simulation datetime index (e.g. `tresh=pd.Timedelta('15 days')`.
-        If no observation is found within this treshold, NaNs are added.
+        If no observation is found within this threshold, NaNs are added.
         If not provided (default), half of the simulation time step is used as
-        treshold.
+        threshold.
 
     mode : str, optional
         kind of data: `flux` for river discharge,
@@ -160,17 +160,17 @@ def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
     # champs sim 1/0 --> plot avec tout le monde mais couleur différente si
     # pas simulé dans les obs
 
-    if tresh is None:
-        # if tresh is None, its set with half timestep from dfsim
+    if thresh is None:
+        # if thresh is None, its set with half timestep from dfsim
         dt  = round((- pd.Series(dfsim.index[::-1]).diff().dt.days).mean() / 2)
-        tresh = pd.Timedelta('{} days'.format(dt))
+        thresh = pd.Timedelta('{} days'.format(dt))
 
     # make sure inputs are df
     dfsim = pd.DataFrame(dfsim, copy=True).sort_index().dropna(how='all')
     dfobs = pd.DataFrame(dfobs, copy=True).sort_index().dropna(how='all')
 
     # clean colnames and levels --> harmonize between obs and sim and avoid
-    # warnings/erros on join from differents levels
+    # warnings/errors on join from differents levels
     dfsim.columns = pd.MultiIndex.from_tuples(
         [('sim', x) for x in dfsim.columns.get_level_values(-1)]
     )
@@ -187,7 +187,7 @@ def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
         ).mean()
         # reset index with end interval, convert categorical index to interval
         # index and get right bound
-        # mid, left, right, lenght : https://pandas.pydata.org/docs/reference/api/pandas.IntervalIndex.html
+        # mid, left, right, length : https://pandas.pydata.org/docs/reference/api/pandas.IntervalIndex.html
         dfobs.index = pd.IntervalIndex(dfobs.index).right
 
         dfobsim = dfsim.join(dfobs, how='left')
@@ -197,7 +197,7 @@ def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
             left=dfsim, right=dfobs, # all df must be sorted by key !
             right_index=True, left_index=True,
             direction='nearest',
-            tolerance=tresh,
+            tolerance=thresh,
             allow_exact_matches=True,
         )
 

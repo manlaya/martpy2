@@ -37,7 +37,7 @@ MART_TEMPLATE['type'] = MART_TEMPLATE['type'].apply(
 
 
 def _parse_mart_file(mart_file, encoding='ISO-8859-1', verbose=False, lang=None):
-    """ Parse mart file into nested dictionnary
+    """ Parse mart file into nested dictionary
 
     Parameters
     ----------
@@ -229,7 +229,7 @@ def _write_mart_file(
     title='mart parameter file',
     lang=None
 ):
-    """ Write a marthe parameter file from a dictionnary of parameters
+    """ Write a marthe parameter file from a dictionary of parameters
 
     Notes
     -----
@@ -240,7 +240,7 @@ def _write_mart_file(
     Parameters
     ----------
     dict_mart : dict
-        Dictionnary of parameters
+        Dictionary of parameters
     mart_file : str
         Path to the marthe parameter file
     write_ext_files : bool, optional
