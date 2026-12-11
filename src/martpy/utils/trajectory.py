@@ -7,15 +7,15 @@ Reads the seeding file (.deptr) the marthe project points at and the trajmar.out
 attributes every trajectory to its seeding point (source/sinks), and turns each
 bundle of pathlines into a capture-zone polygon and a boolean mask.
 
-    >>> import martpy as mart
-    >>> prj = mart.read_rma_file('model.rma')
-    >>> tr = mart.Trajectory.from_project(prj)     # trajmar.out next to the rma
-    >>> tr.to_shape('paths.shp', kind='line')
-    >>> cz = tr.build_capture(offset_m=20.)
-    >>> cm = tr.build_mask()                        # on the MARTHE cells themselves
-    >>> cz.to_shape('capture.shp')
-    >>> cm.save_mask('capture_mask.tmask')          # a MARTHE grid file
-    >>> tr.plot(capture=True, cz_mask=True, color_by='z')
+    >>> import martpy as mart  # doctest: +SKIP
+    >>> prj = mart.read_rma_file('model.rma')  # doctest: +SKIP
+    >>> tr = mart.Trajectory.from_project(prj)      # trajmar.out next to the rma  # doctest: +SKIP
+    >>> tr.to_shape('paths.shp', kind='line')  # doctest: +SKIP
+    >>> cz = tr.build_capture(offset_m=20.)  # doctest: +SKIP
+    >>> cm = tr.build_mask()                        # on the MARTHE cells themselves  # doctest: +SKIP
+    >>> cz.to_shape('capture.shp')  # doctest: +SKIP
+    >>> cm.save_mask('capture_mask.tmask')          # a MARTHE grid file  # doctest: +SKIP
+    >>> tr.plot(capture=True, cz_mask=True, color_by='z')  # doctest: +SKIP
 
 The model is handled through martpy: the project gives the file paths,
 :func:`martpy.grid.load_marthe_grid` gives the geometry.  Two readers martpy
@@ -333,8 +333,8 @@ def _envelope(xy, start, sel, centre, offset_m=0.0, min_width=5.0,
     the other -- so no pathline can fall outside it.  A line whose two paths
     finish more than `gap_factor` times the median gap apart (or `max_gap`
     metres) has split around a stagnation point and is not filled.
-    
-    
+
+
     """
     from shapely.geometry import LineString, Polygon
 
@@ -924,7 +924,7 @@ class Trajectory:
 
         Returns the :class:`CaptureZone`, also kept as ``self.capture``.
         """
-        import geopandas as gpd 
+        import geopandas as gpd
 
         recs, geoms = [], []
         for k, key in self._select(id):

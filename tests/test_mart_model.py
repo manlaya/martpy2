@@ -4,6 +4,7 @@
 import os
 from pathlib import Path
 import tempfile
+import platform
 
 import pytest
 import martpy as mart
@@ -15,7 +16,9 @@ import xarray as xr
 # Assuming tests are run from the project root
 MODEL_DIR = os.path.abspath('tests/data/mart_hallue')
 MODEL_FILE = os.path.join(MODEL_DIR, 'hallue.rma')
-MARTBIN = Path.home() / '.local' / 'bin' / 'marthe'
+MARTBIN = mart.get_martbin(raise_error=False)
+if not MARTBIN:
+    MARTBIN = ''
 
 
 def test_instantiate_model():
@@ -62,7 +65,7 @@ def test_load_model():
 
 def test_load_all_grid():
     model = mart.MartModel(MODEL_FILE)
-    
+
     model.load_all_grid()
 
     assert model.grid is not None
@@ -95,11 +98,11 @@ def test_set_value():
 
     result = model.set_value(zone=1, value=10000.0, varname='charge')
 
-    assert result 
+    assert result
 
 def test_to_marthe_grid():
     model = mart.MartModel(MODEL_FILE)
-    
+
     model.load_all_grid()
     file = tempfile.NamedTemporaryFile(mode='w+', suffix='.charg', delete=True)
     result = model.to_marthe_grid(file.name, 'charge')
@@ -112,7 +115,7 @@ def test_to_marthe_grid():
 
 def test_to_config():
     model = mart.MartModel(MODEL_FILE)
-    
+
     model.load_model()
     file = tempfile.NamedTemporaryFile(mode='w+', encoding='latin-1', suffix='.mart', delete=True)
     model.to_config(file.name, 'PARAM')
@@ -124,7 +127,7 @@ def test_to_config():
 
 def test_to_rma():
     model = mart.MartModel(MODEL_FILE)
-        
+
     model.load_model()
     model.load_all_grid()
     file = tempfile.NamedTemporaryFile(mode='w+', encoding='latin-1', suffix='.rma', delete=True)
@@ -149,5 +152,4 @@ def test_run_model():
 
 if __name__ == '__main__':
     test_instantiate_model()
-    test_load_model_inputs()
     test_get_outputs()

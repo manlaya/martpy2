@@ -25,7 +25,7 @@ _LIAIS_PARSER = re.compile(
 
 
 class MartLiais(pd.DataFrame):
-    """ Liaisons étanches MARTHE (`.liais` file).
+    """Liaisons étanches MARTHE (`.liais` file).
 
     A DataFrame with one row per declared impermeable face on a MARTHE
     cell. Columns:
@@ -39,8 +39,8 @@ class MartLiais(pd.DataFrame):
 
     Examples
     --------
-    >>> liais = MartLiais.from_file('model.liais')
-    >>> liais.write_file('out.liais')
+    >>> liais = MartLiais.from_file('model.liais')  # doctest: +SKIP
+    >>> liais.write_file('out.liais')  # doctest: +SKIP
     """
 
     def __init__(self, df):

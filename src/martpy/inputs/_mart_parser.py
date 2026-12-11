@@ -59,7 +59,7 @@ def _parse_mart_file(mart_file, encoding='ISO-8859-1', verbose=False, lang=None)
     Example
     -------
 
-    >>> _parse_mart('some_file.mart')
+    >>> _parse_mart('some_file.mart')  # doctest: +SKIP
     {
         'outputs': {
             'restart': 0

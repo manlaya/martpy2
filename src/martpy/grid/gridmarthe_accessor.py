@@ -11,15 +11,15 @@ import numpy as np
 
 
 # 1st version is from gridmarthe sources.
-# this code is now developped here,
+# this code is now developed here,
 @xr.register_dataset_accessor('gm')
 class MartGrid(object):
     """ A Marthe grid attributes/methods accessor for xarray.Dataset objects
 
     Example
     --------
-    >>> ds = gm.load_marthe_grid(**kwargs)
-    >>> ds.mart.dropna('permeab', 0.)
+    >>> ds = gm.load_marthe_grid(**kwargs)  # doctest: +SKIP
+    >>> ds.mart.dropna('permeab', 0.)  # doctest: +SKIP
     """
     def __init__(self, xr_obj: Union[xr.Dataset, None] = None):
         self.obj = xr_obj
@@ -27,7 +27,7 @@ class MartGrid(object):
     @staticmethod
     def from_float(zone, value, varname):
         """Load a variable
-                
+
         Parameters
         ----------
         zone : xr.DataArray
@@ -36,7 +36,7 @@ class MartGrid(object):
             float number to set all values
         varname : str
             variable name
-        
+
         Returns
         -------
         xarray.Dataset
@@ -55,7 +55,7 @@ class MartGrid(object):
 
     def merge(self, other_ds, varname=None):
         """Merge current dataset with an other
-                
+
         Parameters
         ----------
         other_ds : xr.Dataset | None
@@ -63,7 +63,7 @@ class MartGrid(object):
 
         varname : str
             varname used for replace the ext
-        
+
         Returns
         -------
         xarray.Dataset
@@ -78,7 +78,7 @@ class MartGrid(object):
                 self.obj = self.obj.rename({varname_to_replace : varname})
 
             ds = xr.merge([self.obj, other_ds], join='outer', compat='no_conflicts')
-        
+
             return ds
         except Exception as e:
             print(f"{e}")
@@ -86,7 +86,7 @@ class MartGrid(object):
 
     def set_value(self, zone, value, varname):
         """Set a value in the dataset
-                        
+
         Parameters
         ----------
         zone : int | None
@@ -95,7 +95,7 @@ class MartGrid(object):
             value to be set in the zone
         varname : str
             variable name
-                
+
         Returns
         -------
         bool
@@ -146,24 +146,24 @@ class MartGrid(object):
                                   as_array=as_array,
                                   only_mask=only_mask,
                                   shp_file=shp_file)
-    
+
     @wraps(gm.assign_coords)
     def assign_coords(self, add_lay=True):
         # self.assign_coords.__doc__ = gm.assign_coords.__doc__  # wraps should do it
         return gm.assign_coords(self.obj, add_lay)
-    
+
     @wraps(gm.stack_coords)
     def stack_coords(self, coords=['z', 'y', 'x']):
         return gm.stack_coords(self.obj, coords)
-    
+
     @wraps(gm.dropna)
     def dropna(self, varname='charge', nan_value=9999.):
         return gm.dropna(ds=self.obj, nanval=nan_value, varname=varname)
-    
+
     @wraps(gm.search_zone)
     def search_zone(self, i=None, j=None, x=None, y=None, z=None):
         return gm.search_zone(self.obj, i=i, j=j, x=x, y=y, z=z)
-    
+
     @wraps(gm.subset_with_coords)
     def subset_with_coords(
         self,
@@ -175,22 +175,22 @@ class MartGrid(object):
         ymax=None
     ):
         return gm.subset_with_coords(self.obj, dims, gdf, xmin, ymin, xmax, ymax)
-    
+
     @wraps(gm.clip_dataset)
     def clip_dataset(self, gdf, crs=27572, engine='gdf'):
         return gm.clip_dataset(self.obj, gdf, crs, engine)
-    
+
     @wraps(gm.to_geodataframe)
     def to_geodataframe(self, epsg='EPSG:27572', fmt='long'):
         # from .mgrid_utils import to_geodataframe
         return gm.to_geodataframe(self.obj, epsg, fmt)
-    
+
     def to_recarray(self):
         """ get grid as np.recarray for pymarthe (PEST-Marthe coupling) compatibility
         """
         df = self.obj.to_dataframe()
         return df.to_records()
-    
+
     @wraps(gm.to_raster)
     def to_raster(
         self,
@@ -203,7 +203,7 @@ class MartGrid(object):
     ):
         gm.to_raster(self.obj, varname, x_dim, y_dim, time, epsg, filename_tpl)
         return None
-    
+
     @wraps(gm.plot_nested_grid)
     def plot_nested_grid(self, ax=None, varname='charge', **kwargs):
         gm.plot_nested_grid(self.obj, ax, varname, **kwargs)

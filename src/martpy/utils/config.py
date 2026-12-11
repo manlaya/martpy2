@@ -5,6 +5,7 @@ Handles persistent user settings.
 """
 
 import os, shutil
+import warnings
 import configparser
 from pathlib import Path
 from platform import uname
@@ -80,7 +81,7 @@ def set_lang(lang):
 
     Parameters
     ----------
-    lang : str
+    lang: str
         'fr' for French, 'en' for English
     """
     if lang not in ['fr', 'en']:
@@ -88,17 +89,48 @@ def set_lang(lang):
     get_config().set('general', 'lang', lang)
 
 
-def _get_martbin(bin='marthe'):
-    """
-    Function to retrieve the path to the MART binary.
-    This function can be modified to change the path as needed.
+def get_martbin(bin='marthe', raise_error=True):
+    """ Function to retrieve the path to the MART binary.
+
+    Parameters
+    ----------
+    bin: str, optional
+        The name of the MARTHE binary to look for. By default, it looks
+        for 'marthe'.
+
+    raise_error: bool, optional
+        Whether to raise an exception in case binary could not be found.
+        By default, it does.
+
+    Returns
+    -------
+    str
+        The path to the MART binary found.
+
+    Notes
+    -----
+    If raising an error is turned off, a warning is still issued.
+
     """
     if uname().system == 'Windows':
         martbin = os.path.join(os.environ.get('Bin_Marthe'), '{}.exe'.format(bin))
         if martbin is None or not os.path.exists(martbin):
-            raise FileNotFoundError(f"MART binary not found at {martbin}")
+            msg = f"MART binary not found at {martbin}"
+            if raise_error:
+                raise FileNotFoundError(msg)
+            else:
+                warnings.warn(msg)
+            return None
+        else:
+            return martbin
     else:
         martbin = shutil.which(bin)
         if not martbin:
-            raise FileNotFoundError("MART binary not found in PATH")
-    return martbin
+            msg = "MART binary not found in PATH"
+            if raise_error:
+                raise FileNotFoundError(msg)
+            else:
+                warnings.warn(msg)
+            return None
+        else:
+            return martbin

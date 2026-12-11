@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 
-from .config import get_lang, set_lang
+from .config import get_lang, set_lang, get_martbin
 from .constant import (
     _ACTION_PARSER,
     _OPT_MAIL_PARSER,
@@ -36,6 +36,7 @@ __all__ = [
     "from_histo_varname",
     "get_lang",
     "set_lang",
+    "get_martbin",
     "get_mart_histo_variables",
     "get_mart_variables",
     "get_mart_actions",
