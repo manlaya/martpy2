@@ -37,6 +37,7 @@ requires-python = ">=3.11, < 3.15"
 Homepage = "https://gitlab.com/brgm/hydrogeological-modelling/marthe-tools/martpy"
 Repository = "https://gitlab.com/brgm/hydrogeological-modelling/marthe-tools/martpy"
 Changelog = "https://gitlab.com/brgm/hydrogeological-modelling/marthe-tools/martpy/-/blob/dev/changelog.md?ref_type=heads"
+Download = "https://pypi.org/project/martpy/"
 # Documentation = ""
 
 [project.scripts]
@@ -118,6 +119,11 @@ commands = [
     ["pytest", "-o", "addopts=", "--doctest-modules", "src/martpy"],
 ]
 
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
 
 [tool.numpydoc_validation]
 checks = [

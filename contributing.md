@@ -35,6 +35,12 @@ python3 -m pip install --group=dev -e .
 
 ### Guideline
 
+- Use the following import convention:
+
+```python
+import martpy as mart
+```
+
 - All code should have tests (or at least try, some are still missing).
 
 - All code should have a minimal documentation
@@ -55,7 +61,7 @@ pre-commit install --install-hooks
     content, or combination unless your patch solve this specific conflict)
   + add test(s) for your patch, and run `pytest` in the root directory to check
     your code with pytest (make sure all tests pass).
-
+  + Please split large MRs when possible.
 
 ### Roadmap
 
@@ -91,38 +97,16 @@ Additional rules may be found in the [Google Python Style Guide](https://google.
 
 To help you with that, a few config files are provided:
 
-- **lint** : Check code with ruff (linting), using the `./ruff.toml` file
-  (also set your editor to use this project local file before a global
-  configuration; e.g.  for VSCode/VSCodium after installing ruff extension,
-  add this in your `settings.json`:
-  `"ruff.configurationPreference": "filesystemFirst"`).
+- **lint** : Check code with ruff (`./ruff.toml`), using the  file, for
+  compliance with PEP8 and other rules.
 
-  This will warn you about import sorting (isort), flake8 and pep8 rules, etc.
-  within your editor.
+- **editorconfig** (`.editorconfig`) for basic settings (https://editorconfig.org/)
+  (indentation, line endings, etc.)
 
-  `martpy` does not strictly follow Black formatting rules, only a few
-  common rules are enforced with ruff. See `./ruff.toml` for more, and `yapf`
-  bullet point below for formatting.
+- (optional) **format** : `martpy` does **not** strictly follow Black/Ruff
+  formatting rules. Please do not use `black` or `ruff format` on the whole
+  project. Format only your code if you want.
 
-- **editorconfig** use the `.editorconfig` file (https://editorconfig.org/):
-  nothing to do for vim, emacs, pycharm; extension required for VSCode/VSCodium.
-  This is used to harmonize indentation, line endings, etc.
-
-- (optional) **format** : Additionally, a `.style.yapf` is provided to help
-  you format your code, with a configurable tool ([yapf](https://github.com/google/yapf)).
-  Run `yapf --diff your/modified/file.py` to see the difference, apply what
-  you want. Using vim or vscodium, you can configure keybindings to format
-  selection only (for vim, use the plugin provided in yapf repo).
-
-  Please do not use `black` (or `ruff format`) on all project. Format only
-  your code.
-
-
-Additionally, use the following import conventions:
-
-```python
-import martpy as mart
-```
 
 #### Docstrings
 
@@ -233,25 +217,34 @@ We have the following policy regarding AI:
 
 - Merge requests: Merging code from AI assistant without human review is not
   allowed. All code need to be human reviewed and tested before any merge. In
-  particular, AI generated code should never be merged in `dev` or `main`
-  branches without human approval (never fully automated, e.g. no AI-only
-  merges).
+  MR, AI may be used for code/patches review, but the final decision should be
+  human.
 
 - Issues/Merge requests message: do not submit issues or merge requests fully
   written by AI assistant or agent. You can make a draft of the issue/MR with
   such tools, but then please edit yourself and rewrite it in your own words,
-  avoid LLMs verbosity.
-  See also https://numpy.org/devdocs/dev/ai_policy.html#communication for
-  comments.  In MR, AI may be used for code/patches review, but the final
-  decision should be human.
+  avoid LLMs verbosity (See also
+  https://numpy.org/devdocs/dev/ai_policy.html#communication) for comments.
 
 - Attribution: please add `Assisted-by: AGENT_NAME MODEL_VERSION` at the
   end of your commit message (multi-line) that add AI generated code,
   with AGENT_NAME and MODEL_VERSION being replaced with the relevant name
   (e.g. Devstral 2, Claude Opus 4.8, Gemma 4 31B, etc.).
-  See (inspired from) https://docs.kernel.org/process/coding-assistants.html
+  See (inspired from) the initial Linux kernel AI policy (https://github.com/torvalds/linux/blob/78d979db6cef557c171d6059cbce06c3db89c7ee/Documentation/process/coding-assistants.rst)
+
+- Contribute at human speed, not AI speed. AI can be used to do many things
+  very fast, but our project moves at human speed. Please also consider
+  splitting large contributions and double check that it fits in the project.
 
 
 *Disclaimer*: These few rules ares inspired by (taken from) the policies of major
 open-source projects such as NumPy (https://numpy.org/devdocs/dev/ai_policy.html)
 or the Linux kernel (https://docs.kernel.org/process/coding-assistants.html).
+
+
+Contributor Licensing Agreement
+-------------------------------
+
+By contributing, you agree that your contribution is distributed under the
+repository's GNU/GPLv3 license and that you have the right to submit any
+included code, text, or data.
