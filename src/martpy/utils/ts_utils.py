@@ -132,20 +132,20 @@ def build_df_obs_sim(dfobs, dfsim, tresh=None, mode='head'):
 
     Parameters
     ----------
-    dfobs: pd.DataFrame
+    dfobs : pd.DataFrame
         observed values, with datetime index.
 
-    dfsim: pd.Dataframe
+    dfsim : pd.Dataframe
         simulated values, with datetime index.
 
-    tresh: pd.Timedelta, optionnal
+    tresh : pd.Timedelta, optionnal
         if provided, setup a time treshold to look for observation data on
         simulation datetime index (e.g. `tresh=pd.Timedelta('15 days')`.
         If no observation is found within this treshold, NaNs are added.
         If not provided (default), half of the simulation time step is used as
         treshold.
 
-    mode: str, optional
+    mode : str, optional
         kind of data: `flux` for river discharge,
         `head` for piezometric data (default)
 

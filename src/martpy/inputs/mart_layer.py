@@ -56,9 +56,9 @@ def read_layer(file_layer, encoding='ISO-8859-1', base=1):
 
     Returns
     -------
-    layers_infos: pandas.DataFrame
+    layers_infos : pandas.DataFrame
         layer informations like layer numbers, thickness, ...
-    geom_infos: dict
+    geom_infos : dict
         dictionnary containing number of nested grids,
         radial grid boolean, cross section grid boolean.
 

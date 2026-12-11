@@ -172,7 +172,7 @@ def read_general_parameters(mart_file):
 
     Returns
     -------
-    dict:
+    dict :
         nested dictionnary with general parameters by block
 
     Example

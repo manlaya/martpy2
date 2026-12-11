@@ -81,7 +81,7 @@ def set_lang(lang):
 
     Parameters
     ----------
-    lang: str
+    lang : str
         'fr' for French, 'en' for English
     """
     if lang not in ['fr', 'en']:
@@ -94,11 +94,11 @@ def get_martbin(bin='marthe', raise_error=True):
 
     Parameters
     ----------
-    bin: str, optional
+    bin : str, optional
         The name of the MARTHE binary to look for. By default, it looks
         for 'marthe'.
 
-    raise_error: bool, optional
+    raise_error : bool, optional
         Whether to raise an exception in case binary could not be found.
         By default, it does.
 

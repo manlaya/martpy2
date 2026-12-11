@@ -80,14 +80,14 @@ def _subset_times(times, step=1, freq='Y', day=1, month=8):
 
     Parameters
     ----------
-    times: pd.Serie
+    times : pd.Serie
         serie with timestamp
-    step: int (istep) or datetime
+    step : int (istep) or datetime
         when to start subset
-    freq: str
+    freq : str
     day : int
         (used if freq=M or freq=Y)
-    month: int
+    month : int
         (used if freq=Y)
     """
     times = times.copy()
@@ -134,9 +134,9 @@ class MartTimeSteps:
 
     Parameters
     ----------
-    times: pd.DataFrame
+    times : pd.DataFrame
         DataFrame with columns ['step', 'time', 'has_action']
-    actions: dict, optional
+    actions : dict, optional
         keys are dates in 'YYYY-MM-DD' format, values are list of actions (dicts)
     """
 
@@ -539,16 +539,16 @@ class MartTimeSteps:
             Order matters: [precip, evap] if mode=1, or [infiltr, runoff] if mode
             is 2 or 4. See example below.
             Template will be filled with year and year+1
-        path_data: str or Path, optional
+        path_data : str or Path, optional
             path to met data. By default current dir.
-        mode: int, optional
+        mode : int, optional
             Hydroclimatic forcings mode. Depend of the hydroclimatic balance
             used in user's model. See MARTHE guide for more explanations.
             Accepted values:
                 - 1: Gardenia coupled balance, use Rainfall and potential
                 evaporatranspiration as forcings;
                 - 2 or 4: Use infiltration and runoff fluxes.
-        setp: int or datetime, optional
+        setp : int or datetime, optional
             Step to start adding forcings. If int is passed, it is used to find
             the step indice ; if datetime is passed, it used to find the date
             in timesteps.
@@ -694,7 +694,7 @@ class MartTimeSteps:
             First line of file (description, title)
         encoding : str, optional.
             encoding for file to write. Default
-        lang: str, optional
+        lang : str, optional
             language of pastp file. Default is
             the current language of the configuration. See :py:func:`get_lang`.
             and :py:func:`set_lang`.
@@ -941,7 +941,7 @@ def _build_timestep(istep, date, dactions, write_ext_files=False, lang='fr', **k
 
     Parameters
     ----------
-    istep: int
+    istep : int
         index of time step. 0-based. The 0 step is steady state.
     date : datetime object or pd.Timestamp
         corresponding date for current timestep.
@@ -951,7 +951,7 @@ def _build_timestep(istep, date, dactions, write_ext_files=False, lang='fr', **k
     write_ext_files : bool, optional
         Option to write modin as external files. Default is False: modin instructions
         are melted in the .mart|.pastp file.
-    lang: str, optional
+    lang : str, optional
         language to use (fr, en). Default is 'fr'
 
     Returns

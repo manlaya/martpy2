@@ -28,7 +28,7 @@ def read_rma_file(rma_file):
 
     Parameters
     ----------
-    rma_file: `str`
+    rma_file : `str`
         Path to the RMA file to read.
     """
     return MartProject.from_rma_file(rma_file)
@@ -42,13 +42,13 @@ class MartProject:
 
         Parameters
         ----------
-        rma_file: `str`
+        rma_file : `str`
             Path to the RMA file to write.
 
-        files: `dict`
+        files : `dict`
             Dictionary containing the files the RMA project points to.
 
-        title: `str`
+        title : `str`
             Title of the MARTHE project to insert in the RMA file.
         """
         self.rma_file = rma_file
@@ -60,7 +60,7 @@ class MartProject:
 
         Parameters
         ----------
-        only_active: `bool`, optional
+        only_active : `bool`, optional
             Whether to filter files to get only the current activated
             files. By default, it does.
 
@@ -79,13 +79,13 @@ class MartProject:
 
         Parameters
         ----------
-        dict_files: `dict`, optional
+        dict_files : `dict`, optional
             Dictionary containing the files the RMA project points to.
             The keys are the file extensions and the values are the paths.
             The keys must be in the list of valid extensions.
             See :py:func:`martpy.get_mart_variables`.
 
-        **files: `dict`
+        **files : `dict`
            Dictionary containing the files the RMA project points to, passed
            as keywords arguments instead of dict.
 
@@ -137,7 +137,7 @@ class MartProject:
 
         Parameters
         ----------
-        rma_file: `str`
+        rma_file : `str`
             Path to the RMA file to read.
         """
         files = _parse_marthe_project(rma_file)
@@ -149,11 +149,11 @@ class MartProject:
 
         Parameters
         ----------
-        rma_file: `str`
+        rma_file : `str`
             Path to the RMA file to write. Default is the rma file of
             the class instance (i.e overwrite!)
 
-        title: `str`
+        title : `str`
             Title of the MARTHE project to insert in the RMA file.
             default is None (i.e use existing title)
         """
@@ -211,7 +211,7 @@ class MartModel(MartProject):
 
     def _load_var(self, varname, file):
         """Loads a variable
-                
+
         Parameters
         ----------
         varname : str
@@ -233,7 +233,7 @@ class MartModel(MartProject):
 
     def _load_grid(self, varname, file, **kwargs):
         """Loads a single grid
-        
+
         Parameters
         ----------
         varname : str
@@ -246,7 +246,7 @@ class MartModel(MartProject):
             zone_coord = self.grid['zone']
             # create a new dataset where all values are the given value
             ds = xr.Dataset.gm.from_float(zone_coord, file, varname)
-            
+
         elif self.grid is None or varname not in self.grid.data_vars:
             absolute_path = Path(self.model_path) / file
             ds = xr.Dataset.gm.load_marthe_grid(filename=str(absolute_path), **kwargs)
@@ -261,12 +261,12 @@ class MartModel(MartProject):
 
     def load_model(self,):
         """Load .mart, .pastp, .layer files
-                
+
         Returns
         -------
         None
             Set internal properties (_mart_histo, _mart_layer etc.)
-        
+
         """
         # load .mart (mart_param from file), .pastp, .layer, .permh
         mart_variables = get_mart_variables()
@@ -287,7 +287,7 @@ class MartModel(MartProject):
         -------
         None
             Set internal property (grid)
-                
+
         """
         mart_variables = get_mart_variables()
         files = self.get_files()
@@ -317,17 +317,17 @@ class MartModel(MartProject):
         -------
         xr.DataArray
             Returns a xarray Dataarray from var
-                
+
         """
         if self.grid is None:
             return
         elif varname.lower() in self.grid.data_vars:
             return self.grid[varname.lower()]
         return
-        
+
     def set_value(self, zone, value, varname):
         """Set a value in the dataset
-                        
+
         Parameters
         ----------
         zone : int | None
@@ -336,7 +336,7 @@ class MartModel(MartProject):
             value to be set in the zone
         varname : str
             variable name
-                
+
         Returns
         -------
         bool
@@ -344,7 +344,7 @@ class MartModel(MartProject):
         """
         if self.grid is None:
             return False
-        
+
         elif varname.lower() in self.grid.data_vars:
             result = self.grid.gm.set_value(zone, value, varname.lower())
             if result and varname == 'permeab':
@@ -357,7 +357,7 @@ class MartModel(MartProject):
 
     def to_marthe_grid(self, fileout, varname, from_z=0.0):
         """Save the MartModel object to a marthe grid
-                        
+
         Parameters
         ----------
         fileout : str
@@ -366,7 +366,7 @@ class MartModel(MartProject):
             variable name
         from_z : float
             z dim
-                
+
         Returns
         -------
         int
@@ -403,14 +403,14 @@ class MartModel(MartProject):
 
     def to_rma(self, fileout, from_z=0.0):
         """Save the MartModel object to a .rma
-                        
+
         Parameters
         ----------
         fileout : str
             absolute path to save the file
         from_z : float
             z dim, if 0.0 no z dim selected
-                
+
         Returns
         -------
         bool

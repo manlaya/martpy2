@@ -87,7 +87,7 @@ class MartHisto(pd.DataFrame):
             a custom header in file, by default 'Marthe Time series'
         encoding : str, optional
             encoding for the file, by default 'ISO-8859-1'
-        lang: str, optional
+        lang : str, optional
             Language of the file, by default 'fr' (french) or 'en' for english
         """
         histo_lines = _build_header(title, lang)

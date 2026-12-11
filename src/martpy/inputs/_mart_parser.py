@@ -52,7 +52,7 @@ def _parse_mart_file(mart_file, encoding='ISO-8859-1', verbose=False, lang=None)
 
     Returns
     -------
-    dict:
+    dict :
         nested dict storing mart file parameters by block
         initial parameters value are stored as a list of dict
 

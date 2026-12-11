@@ -369,13 +369,13 @@ def _build_parameter_block(dict_param, write_ext_files=False, mode='str', **kwar
     Parameters
     ----------
 
-    dict_param: dict
+    dict_param : dict
         dictionnary of parameters to write as a block (init param, modin, timestep),
         as read with :py:func:`_parse_parameter_block`.
-    write_ext_files: bool, optional
+    write_ext_files : bool, optional
         Option to write modin as external files. Default is False: modin instructions
         are melted in the .mart|.pastp file.
-    mode: str, optional
+    mode : str, optional
         `str` (default) or `list` to return parameters as a multiline string
         or as a list of lines
 

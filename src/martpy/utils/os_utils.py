@@ -51,7 +51,7 @@ def mv_res(src_dir='.', dst_dir='./run'):
 
     Returns
     -------
-    int:
+    int :
         status, 0 if success
     """
     os.makedirs(dst_dir, exist_ok=True)
